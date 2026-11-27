@@ -1,5 +1,5 @@
 ---
-title: "2026 Nikko Trail 45K Race Report: Sightseeing Run With a Cold, Voluntary DNF at 33km"
+title: "2026 Nikko Trail 45K Race Report"
 description: "Race report from the 11th Nikko National Park Mountain Running Race (Nantai Course, 45K). Ran 33.76km with 1,942m of elevation gain in rain and autumn foliage while fighting a cold, before taking a voluntary DNF at Inarigawa Aid. Covers course conditions, rain gear impressions, a no-electrolyte nutrition test, and pre-race trail muscle adaptation."
 date: 2026-11-27
 slug: 2026-nikko-trail-45k-race-report
