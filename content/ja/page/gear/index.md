@@ -37,6 +37,7 @@ description: "実際にトレーニングとレースで使っているトライ
 | レースシューズ | Adidas Adizero Adios Pro 4 | [Amazon JP](https://amzn.to/4uztDcI) / [US](https://amzn.to/3QncEw7) / [Shopee](https://s.shopee.tw/8fQ0i4MlPi) / [Coupang](https://coupa.ng/cnFwz8) |
 | レースシューズ | ASICS Metaspeed Edge Tokyo | [Amazon JP](https://amzn.to/4etSJDZ) / [US](https://amzn.to/4ourFJ9) / [Shopee](https://s.shopee.tw/3g1Kl4SDih) |
 | 練習用シューズ | ASICS Superblast 3 | [Amazon JP](https://amzn.to/4vHmRmi) / [US](https://amzn.to/3S8ymEN) / [Shopee](https://s.shopee.tw/1qZgZlgvvT) |
+| スピード練習用シューズ | ASICS Magic Speed 5（ワイド） | 27.0 cm、インターバル・tempo 用 · [Amazon JP](https://link.amazon/B04dInrD2) |
 
 ## ⌚ テック＆電子機器
 
@@ -64,4 +65,4 @@ description: "実際にトレーニングとレースで使っているトライ
 
 ---
 
-*最終更新：2026年6月*
+*最終更新：2026年12月*

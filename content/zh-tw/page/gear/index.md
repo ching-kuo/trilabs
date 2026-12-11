@@ -37,6 +37,7 @@ description: "我實際在訓練和比賽中長期使用的鐵人三項裝備清
 | 比賽跑鞋 | Adidas Adizero Adios Pro 4 | [Amazon JP](https://amzn.to/4uztDcI) / [US](https://amzn.to/3QncEw7) / [蝦皮](https://s.shopee.tw/8fQ0i4MlPi) / [酷澎](https://coupa.ng/cnFwz8) |
 | 比賽跑鞋 | ASICS Metaspeed Edge Tokyo | [Amazon JP](https://amzn.to/4etSJDZ) / [US](https://amzn.to/4ourFJ9) / [蝦皮](https://s.shopee.tw/3g1Kl4SDih) |
 | 訓練跑鞋 | ASICS Superblast 3 | [Amazon JP](https://amzn.to/4vHmRmi) / [US](https://amzn.to/3S8ymEN) / [蝦皮](https://s.shopee.tw/1qZgZlgvvT) |
+| 速度訓練跑鞋 | ASICS Magic Speed 5（寬楦） | 27.0 cm，間歇與 tempo 課表 · [Amazon JP](https://link.amazon/B04dInrD2) / [蝦皮](https://s.shopee.tw/2Vty7Fh337) |
 
 ## ⌚ 科技裝置
 
@@ -64,4 +65,4 @@ description: "我實際在訓練和比賽中長期使用的鐵人三項裝備清
 
 ---
 
-*最後更新：2026 年 6 月*
+*最後更新：2026 年 12 月*

@@ -37,6 +37,7 @@ description: "The triathlon gear I actually train and race with — swim, bike, 
 | Race shoes | Adidas Adizero Adios Pro 4 | [Amazon JP](https://amzn.to/4uztDcI) / [US](https://amzn.to/3QncEw7) / [Shopee](https://s.shopee.tw/8fQ0i4MlPi) / [Coupang](https://coupa.ng/cnFwz8) |
 | Race shoes | ASICS Metaspeed Edge Tokyo | [Amazon JP](https://amzn.to/4etSJDZ) / [US](https://amzn.to/4ourFJ9) / [Shopee](https://s.shopee.tw/3g1Kl4SDih) |
 | Training shoes | ASICS Superblast 3 | [Amazon JP](https://amzn.to/4vHmRmi) / [US](https://amzn.to/3S8ymEN) / [Shopee](https://s.shopee.tw/1qZgZlgvvT) |
+| Speed training shoes | ASICS Magic Speed 5 (Wide) | 27.0 cm, intervals & tempo · [Amazon JP](https://link.amazon/B04dInrD2) / [Shopee](https://s.shopee.tw/2Vty7Fh337) |
 
 ## ⌚ Tech & Electronics
 
@@ -64,4 +65,4 @@ description: "The triathlon gear I actually train and race with — swim, bike, 
 
 ---
 
-*Last updated: June 2026*
+*Last updated: December 2026*
