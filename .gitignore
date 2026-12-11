@@ -7,3 +7,4 @@ node_modules/
 
 # local scratch — drafts, raw activity exports, source images (kept locally, not pushed)
 _scratch/
+slides/
