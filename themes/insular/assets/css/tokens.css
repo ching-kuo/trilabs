@@ -32,18 +32,24 @@
   --accent:#B8350B; --accent-2:#8C2607; --accent-fg:#FDFBF6;
 }
 
+/* Japanese pages: same roles, JP glyph forms. The JP webfonts are linked from baseof.html on /ja/ only. */
+html[lang="ja"] {
+  --zh-sans:  -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  --zh-serif: "Iowan Old Style", "Charter", "Cambria", Georgia, "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
 [data-mode="dark"] {
   --bg-0:#181C24; --bg-1:#1D222C; --bg-2:#252B36; --bg-3:#323847;
-  --fg-0:#D4D7DE; --fg-1:#A8ADB8; --fg-2:#777C88; --fg-3:#525866;
+  --fg-0:#D4D7DE; --fg-1:#A8ADB8; --fg-2:#8E93A0; --fg-3:#525866;
   --line:#2A3140; --line-strong:#D4D7DE;
-  --accent:#E04C1A; --accent-2:#C03A0E; --accent-fg:#181C24;
+  --accent:#F0683A; --accent-2:#FF8A5C; --accent-fg:#181C24;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-mode="light"]) {
     --bg-0:#181C24; --bg-1:#1D222C; --bg-2:#252B36; --bg-3:#323847;
-    --fg-0:#D4D7DE; --fg-1:#A8ADB8; --fg-2:#777C88; --fg-3:#525866;
+    --fg-0:#D4D7DE; --fg-1:#A8ADB8; --fg-2:#8E93A0; --fg-3:#525866;
     --line:#2A3140; --line-strong:#D4D7DE;
-    --accent:#E04C1A; --accent-2:#C03A0E; --accent-fg:#181C24;
+    --accent:#F0683A; --accent-2:#FF8A5C; --accent-fg:#181C24;
   }
 }

@@ -21,6 +21,15 @@ img { max-width: 100%; height: auto; display: block; }
 .tl-mono  { font-family: var(--mono); font-feature-settings: "tnum" 1, "zero" 1; }
 .tl-serif { font-family: var(--zh-serif); }
 
+/* Keyboard focus: one visible ring everywhere. */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .container { max-width: 1180px; margin: 0 auto; padding-left: 40px; padding-right: 40px; }
 
 /* ---------- Top bar ---------- */
@@ -71,7 +80,7 @@ img { max-width: 100%; height: auto; display: block; }
 .lang {
   font-family: var(--mono);
   font-size: 11px;
-  color: var(--fg-3);
+  color: var(--fg-2);
   letter-spacing: 0.2em;
   display: flex;
   gap: 10px;
@@ -177,7 +186,7 @@ img { max-width: 100%; height: auto; display: block; }
 .race-card .my {
   font-family: var(--mono);
   font-size: 10px;
-  color: var(--fg-3);
+  color: var(--fg-2);
   letter-spacing: 0.2em;
   display: block;
   margin-top: 4px;
@@ -352,8 +361,8 @@ img { max-width: 100%; height: auto; display: block; }
   transition: border-color 0.15s, color 0.15s;
 }
 .pager .p-btn:hover { border-color: var(--accent); color: var(--accent); }
-.pager .p-btn.disabled { color: var(--fg-3); cursor: default; }
-.pager .p-btn.disabled:hover { border-color: var(--line); color: var(--fg-3); }
+.pager .p-btn.disabled { color: var(--fg-2); cursor: default; }
+.pager .p-btn.disabled:hover { border-color: var(--line); color: var(--fg-2); }
 .pager .p-btn.active { background: var(--fg-0); color: var(--bg-0); border-color: var(--fg-0); }
 .pager .p-btn.active:hover { color: var(--bg-0); border-color: var(--fg-0); }
 
@@ -926,6 +935,7 @@ html[lang="ja"] .art p { text-align: justify; text-justify: inter-character; }
   outline: none;
 }
 .search-wrap input[type="search"]:focus { border-bottom-color: var(--accent); }
+.search-wrap input[type="search"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .search-results { list-style: none; padding: 0; margin: 0; }
 .search-results li {
   padding: 18px 0;
@@ -971,7 +981,18 @@ html[lang="ja"] .art p { text-align: justify; text-justify: inter-character; }
   transition: border-color 0.15s, color 0.15s;
 }
 .tax-cloud a:hover { border-color: var(--accent); color: var(--accent); }
-.tax-cloud .count { color: var(--fg-3); margin-left: 8px; }
+.tax-cloud .count { color: var(--fg-2); margin-left: 8px; }
+
+/* ---------- CJK: no synthesized italics ---------- */
+/* Chinese and Japanese faces have no italic; browsers fake one by slanting the glyphs. */
+html[lang^="zh"] .banner .desc,
+html[lang="ja"] .banner .desc,
+html[lang^="zh"] .art-head .lede,
+html[lang="ja"] .art-head .lede,
+html[lang^="zh"] .art blockquote,
+html[lang="ja"] .art blockquote,
+html[lang^="zh"] .page-content blockquote,
+html[lang="ja"] .page-content blockquote { font-style: normal; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 900px) {
