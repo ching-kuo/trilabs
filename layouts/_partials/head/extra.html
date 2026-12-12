@@ -1,2 +1,12 @@
+<script>
+  {{- /* Tag likely crawlers instead of dropping them; Umami reads umamiConfig.tag when data-tag is absent.
+    Sizes come from this site's Umami data (100% bounce, no referrer, no TW visitors); every square >=1000px screen seen was a bot.
+    List uses Umami's own "WxH" format, so extend it from the Screens report. */}}
+  if (navigator.webdriver === true
+    || (screen.width === screen.height && screen.width >= 1000)
+    || ['800x600', '1280x1200', '1600x1200', '1800x1125'].includes(screen.width + 'x' + screen.height)) {
+    window.umamiConfig = { tag: 'bot-suspect' };
+  }
+</script>
 <script defer src="https://stats.trilabs.dev/script.js" data-website-id="5fe57600-2067-40a9-bcc8-1168aa321f5a"></script>
 {{ partial "head/schema.html" . }}
