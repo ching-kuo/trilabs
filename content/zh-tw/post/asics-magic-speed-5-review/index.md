@@ -65,9 +65,10 @@ Magic Speed 這個系列我以前沒穿過，不過看過去幾代的規格，�
 2. **跟 Superblast 3 幾乎同一套泡棉，調性卻完全不同**：兩雙都是上層 FF LEAP 配下層 FF BLAST+，但 Magic Speed 5 薄了 9 mm、輕了超過 40 g，中間還多了一片全長碳纖維板。
 3. **重量貼近比賽鞋**：官方標示 196 g，跟 Metaspeed Edge Tokyo 的差距已經不到 30 g。
 
+{{< slider >}}
 {{< figure src="ms5_weight_left.webp" alt="ASICS Magic Speed 5 寬楦版左腳秤重：195.5 g" caption="左腳實測 195.5 g（TANITA KJ-114，最小刻度 0.5 g）。" >}}
-
 {{< figure src="ms5_weight_right.webp" alt="ASICS Magic Speed 5 寬楦版右腳秤重：198.5 g" caption="右腳實測 198.5 g，左右腳相差 3 g。" >}}
+{{< /slider >}}
 
 實際上電子秤（TANITA KJ-114）量這雙 **27.0 cm 寬楦版** 的結果蠻漂亮的：**左腳 195.5 g、右腳 198.5 g**（左右腳差 3 g）。ASICS 官方標示的 196 g 就是以 27.0 cm 為基準，原本以為寬楦版用料多一點會破 200 g，結果兩腳都壓在 200 g 以內，幾乎貼著官方數字。對比我自己的同尺寸 Superblast 3（實測左腳 231 g、右腳 233 g），單腳輕了大約 34–35 g，拿在手上的差異其實很明顯。
 

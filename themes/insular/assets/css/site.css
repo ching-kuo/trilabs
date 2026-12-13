@@ -620,6 +620,10 @@ html[lang="ja"] .art p { text-align: justify; text-justify: inter-character; }
 
 .art .table-scroll { margin: 28px 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .art .table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* slider shortcode: 88% slides so the next photo peeks in */
+.art .slider { display: flex; gap: 12px; margin: 32px 0; padding-bottom: 10px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.art .slider > figure { flex: 0 0 88%; margin: 0; scroll-snap-align: start; }
+.art .slider img { margin: 0; }
 .art table {
   width: 100%;
   border-collapse: collapse;

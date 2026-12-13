@@ -126,3 +126,5 @@ hrt_leg_fitbit:
   other: "Fitbit Air"
 hrt_days:
   other: "月,火,水,木,金,土,日"
+slider_label:
+  other: "写真スライダー、横にスワイプまたはスクロールしてほかの写真を表示"

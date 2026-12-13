@@ -126,3 +126,5 @@ hrt_leg_fitbit:
   other: "Fitbit Air"
 hrt_days:
   other: "Mon,Tue,Wed,Thu,Fri,Sat,Sun"
+slider_label:
+  other: "Photo slider, swipe or scroll sideways for more"

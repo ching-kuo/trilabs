@@ -64,9 +64,10 @@ ASICS のスピード系ラインナップの中に並べてみると、この�
 2. **Superblast 3 と同じフォーム構成でも性格は別物**：どちらも上層 FF LEAP＋下層 FF BLAST+ ですが、Magic Speed 5 は 9 mm 薄く、40 g 以上軽く、さらにフルレングスのカーボンプレートが入っています。
 3. **レースシューズに近い重量**：公称 196 g で、Metaspeed Edge Tokyo との差は 30 g 未満に収まっています。
 
+{{< slider >}}
 {{< figure src="ms5_weight_left.webp" alt="ASICS Magic Speed 5 ワイド版 左足の実測重量：195.5 g" caption="左足の実測は 195.5 g（TANITA KJ-114、最小目盛 0.5 g）。" >}}
-
 {{< figure src="ms5_weight_right.webp" alt="ASICS Magic Speed 5 ワイド版 右足の実測重量：198.5 g" caption="右足の実測は 198.5 g。左右差は 3 g。" >}}
+{{< /slider >}}
 
 実際にキッチンスケール（TANITA KJ-114）で **27.0 cm ワイド版** を量ってみると、**左足 195.5 g、右足 198.5 g**（左右差 3 g）でした。ASICS の公称 196 g は 27.0 cm 基準なので、アッパーの生地が増えるワイド版は 200 g を超えるかと思っていましたが、左右とも 200 g 未満に収まって公称値とほぼ一致しています。手元の同サイズ Superblast 3（実測 左 231 g / 右 233 g）と比べると片足あたり約 34–35 g 軽く、手に取った瞬間から差がわかります。
 

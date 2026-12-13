@@ -65,9 +65,10 @@ A few numbers stand out right away:
 2. **Same foam pairing as the Superblast 3, completely different ride:** Both shoes pair FF LEAP on top with FF BLAST+ underneath, but the Magic Speed 5 is 9 mm thinner, more than 40 g lighter, and adds a full-length carbon plate.
 3. **Close to race-shoe weight:** At a listed 196 g, it sits within 30 g of the Metaspeed Edge Tokyo.
 
+{{< slider >}}
 {{< figure src="ms5_weight_left.webp" alt="ASICS Magic Speed 5 Wide left shoe weight on scale: 195.5 g" caption="Left shoe measured 195.5 g (TANITA KJ-114 scale, 0.5 g increments)." >}}
-
 {{< figure src="ms5_weight_right.webp" alt="ASICS Magic Speed 5 Wide right shoe weight on scale: 198.5 g" caption="Right shoe measured 198.5 g, a 3 g difference between left and right." >}}
+{{< /slider >}}
 
 On my TANITA KJ-114 scale, my **27.0 cm Wide** pair came in at **195.5 g left and 198.5 g right** (a 3 g difference). ASICS lists 196 g for 27.0 cm, so I expected the Wide version to creep over 200 g with the extra upper material. Both shoes stayed under 200 g and right on the official spec. Compared to my same-size Superblast 3 (231 g left, 233 g right), it is 34–35 g lighter per shoe, and you feel that immediately in hand.
 
