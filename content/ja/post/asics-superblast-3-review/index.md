@@ -42,11 +42,12 @@ Megablast をメインのトレーニングシューズとして使ってきま�
 | **フォーム** | FF LEAP + FF BLAST+ | FF Turbo + FF BLAST+ | FF Turbo² |
 | **適した用途** | Z2〜Z3、ロング走 | Z2〜Z3 定常走 | Z3〜Z4、レース |
 
+{{< slider >}}
 <!-- PHOTO 2: weight scale showing right shoe 233g -->
-<img src="/img/superblast-3-review/sb_weight_right.webp" loading="lazy" alt="Superblast 3 右足重量：233g">
-
+<img src="/img/superblast-3-review/sb_weight_right.webp" width="2134" height="1600" loading="lazy" alt="Superblast 3 右足重量：233g">
 <!-- PHOTO 3: weight scale showing left shoe 231g -->
-<img src="/img/superblast-3-review/sb_weight_left.webp" loading="lazy" alt="Superblast 3 左足重量：231g">
+<img src="/img/superblast-3-review/sb_weight_left.webp" width="2134" height="1600" loading="lazy" alt="Superblast 3 左足重量：231g">
+{{< /slider >}}
 
 ASICS の公式スペックでは US9 で約 239 g ですが、自分の US9 は右足 233 g、左足 231 g でした。スタックとクッションが増えたにもかかわらず、Superblast 2 より 10 g 軽くなっています。履いた感覚もそれに一致します。
 

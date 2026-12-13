@@ -40,11 +40,12 @@ review:
 | **中底材料** | FF LEAP + FF BLAST+ | FF Turbo + FF BLAST+ | FF Turbo² |
 | **最適合用途** | Z2–Z3、長跑 | Z2–Z3 穩定跑 | Z3–Z4、比賽 |
 
+{{< slider >}}
 <!-- PHOTO 2: weight scale showing right shoe 233g -->
-<img src="/img/superblast-3-review/sb_weight_right.webp" loading="lazy" alt="右腳重量：233g">
-
+<img src="/img/superblast-3-review/sb_weight_right.webp" width="2134" height="1600" loading="lazy" alt="右腳重量：233g">
 <!-- PHOTO 3: weight scale showing left shoe 231g -->
-<img src="/img/superblast-3-review/sb_weight_left.webp" loading="lazy" alt="左腳重量：231g">
+<img src="/img/superblast-3-review/sb_weight_left.webp" width="2134" height="1600" loading="lazy" alt="左腳重量：231g">
+{{< /slider >}}
 
 ASICS 官方標示 US9 重量約 239 g，我自己的 US9 實測右腳 233 g、左腳 231 g。比 Superblast 2 輕了 10 g，但緩衝反而更多——穿上腳確實感覺得到。
 

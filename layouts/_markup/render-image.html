@@ -1,0 +1,37 @@
+{{- /* Hugo v0.172.1 embedded image render hook, with two changes: loading="lazy" decoding="async",
+       and width/height from the image resource (raster only) so lazy images reserve their space and
+       don't shift the layout. Markdown attributes such as {loading="eager"} override these, but only reach
+       .Attributes if hugo.yaml enables markup.goldmark.parser.attribute.block and sets
+       wrapStandAloneImageWithinParagraph: false (neither is set today). */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- $img := false -}}
+{{- if and (not $u.IsAbs) (not (strings.HasPrefix .Destination "//")) -}}
+	{{- $path := strings.TrimPrefix "./" $u.Path -}}
+	{{- with or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+		{{- $src = .RelPermalink -}}
+		{{- if and (eq .ResourceType "image") (ne .MediaType.SubType "svg") }}{{ $img = . }}{{ end -}}
+		{{- with $u.RawQuery -}}
+			{{- $src = printf "%s?%s" $src . -}}
+		{{- end -}}
+		{{- with $u.EscapedFragment -}}
+			{{- $src = printf "%s#%s" $src . -}}
+		{{- end -}}
+	{{- end -}}
+{{- else if or
+			(not (eq $u.Scheme "javascript" "vbscript" "file" "data"))
+			(and (eq $u.Scheme "data") (strings.FindRE `(?i)^image/(png|gif|jpeg|webp);` $u.Opaque 1)) -}}
+	{{- $src = $src | safeURL -}}
+{{- end -}}
+{{- $defaults := dict "loading" "lazy" "decoding" "async" -}}
+{{- /* like figure.html: an author-given width or height disables the resource size, so the pair never mixes */ -}}
+{{- if and $img (not .Attributes.width) (not .Attributes.height) }}{{ $defaults = merge $defaults (dict "width" $img.Width "height" $img.Height) }}{{ end -}}
+{{- $attrs := merge $defaults .Attributes -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}"
+	{{- with .Title }} title="{{ . }}" {{- end -}}
+	{{- range $k, $v := $attrs -}}
+		{{- if $v -}}
+			{{- printf " %s=%q" $k ($v | transform.HTMLEscape) | safeHTMLAttr -}}
+		{{- end -}}
+	{{- end -}}>
+{{- /**/ -}}

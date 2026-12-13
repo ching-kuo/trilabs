@@ -42,11 +42,12 @@ That's the short version. Here's everything else.
 | **Foam** | FF LEAP + FF BLAST+ | FF Turbo + FF BLAST+ | FF Turbo² |
 | **Best for** | Z2–Z3, long runs | Z2–Z3 steady | Z3–Z4, racing |
 
+{{< slider >}}
 <!-- PHOTO 2: weight scale showing right shoe 233g -->
-<img src="/img/superblast-3-review/sb_weight_right.webp" loading="lazy" alt="Superblast 3 right shoe weight: 233g">
-
+<img src="/img/superblast-3-review/sb_weight_right.webp" width="2134" height="1600" loading="lazy" alt="Superblast 3 right shoe weight: 233g">
 <!-- PHOTO 3: weight scale showing left shoe 231g -->
-<img src="/img/superblast-3-review/sb_weight_left.webp" loading="lazy" alt="Superblast 3 left shoe weight: 231g">
+<img src="/img/superblast-3-review/sb_weight_left.webp" width="2134" height="1600" loading="lazy" alt="Superblast 3 left shoe weight: 231g">
+{{< /slider >}}
 
 ASICS lists the weight at around 239 g in US9. My pair came in at 233 g right and 231 g left. 10 g lighter than the Superblast 2 despite more stack — and it feels that way on foot.
 

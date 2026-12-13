@@ -128,3 +128,5 @@ hrt_days:
   other: "一,二,三,四,五,六,日"
 slider_label:
   other: "照片輪播，左右滑動或捲動查看更多"
+slider_dot:
+  other: "照片"

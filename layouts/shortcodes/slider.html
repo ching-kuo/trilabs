@@ -1,6 +1,9 @@
 {{- /* Swipeable row for photos that belong together (e.g. left/right shoe on the scale).
+       Each direct child (figure or img) is one slide; theme.js adds the dot navigation.
        Styles: .art .slider in themes/insular/assets/css/site.css.
        Usage: {{< slider >}} {{< figure ... >}} {{< figure ... >}} {{< /slider >}} */ -}}
-<div class="slider" role="region" aria-label="{{ i18n "slider_label" }}" tabindex="0">
+<div class="slider">
+<div class="slider-track" role="region" aria-label="{{ i18n "slider_label" }}" data-dot-label="{{ i18n "slider_dot" }}" tabindex="0">
 {{ .Inner }}
+</div>
 </div>

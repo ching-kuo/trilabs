@@ -86,3 +86,50 @@
     });
   });
 })();
+
+// Photo slider: one dot per slide; the active dot follows the slide in view, and clicking a dot scrolls to it.
+// Without JS the slider stays a plain scroll-snap row with a visible scrollbar.
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!("IntersectionObserver" in window)) return;
+    document.querySelectorAll(".slider").forEach(function (slider) {
+      var track = slider.querySelector(".slider-track");
+      if (!track || track.children.length < 2) return;
+      var slides = Array.prototype.slice.call(track.children);
+      var nav = document.createElement("div");
+      nav.className = "slider-dots";
+      nav.setAttribute("role", "group");
+      nav.setAttribute("aria-label", track.getAttribute("aria-label"));
+      var dots = slides.map(function (slide, i) {
+        var dot = document.createElement("button");
+        dot.type = "button";
+        // name each dot after its photo (alt text); the numbered label is only a fallback for images without alt
+        var img = slide.tagName === "IMG" ? slide : slide.querySelector("img");
+        dot.setAttribute("aria-label", (img && img.alt) || track.dataset.dotLabel + " " + (i + 1) + " / " + slides.length);
+        // track is position:relative, so offsetLeft is measured from the track's edge;
+        // smooth vs instant comes from the CSS scroll-behavior (off under reduced motion)
+        dot.addEventListener("click", function () { track.scrollTo({ left: slide.offsetLeft }); });
+        nav.appendChild(dot);
+        return dot;
+      });
+      var current = null;
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          // a slide scrolling away still intersects below the threshold; only a mostly visible slide is current
+          if (entry.intersectionRatio < 0.6) return;
+          if (current) current.removeAttribute("aria-current");
+          current = dots[slides.indexOf(entry.target)];
+          current.setAttribute("aria-current", "true");
+        });
+      }, { root: track, threshold: 0.6 });
+      slides.forEach(function (slide) { observer.observe(slide); });
+      slider.appendChild(nav);
+      slider.classList.add("has-dots");
+    });
+  });
+})();
+
+// Lazy images that were never scrolled near would print as blank boxes, so fetch them all before printing.
+window.addEventListener("beforeprint", function () {
+  document.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = "eager"; });
+});
