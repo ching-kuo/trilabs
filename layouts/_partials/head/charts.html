@@ -1,0 +1,26 @@
+{{- /* Chart.js shortcodes (hr-comparison, hr-trends, interval-power): one deferred load per page instead of a
+       render-blocking <script> in the middle of the article. The shortcodes build their charts on DOMContentLoaded,
+       which fires after deferred scripts have run. Shared chart CSS is in site.css (.chart-box).
+       ponytail: Chart.js from CDN; a stalled cdnjs delays DOMContentLoaded (and theme.js) on chart pages. Self-host if it ever matters. */ -}}
+{{- if or (.HasShortcode "hr-comparison") (.HasShortcode "hr-trends") (.HasShortcode "interval-power") }}
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" integrity="sha384-bs/nf9FbdNouRbMiFcrcZfLXYPKiPaGVGplVbv7dLGECccEXDW+S3zjqSKR5ZEaD" crossorigin="anonymous"></script>
+<script>
+  // Drag-to-scroll for every chart's .scroll-wrap, active only while it has class "grab"
+  document.addEventListener("DOMContentLoaded", () => document.querySelectorAll(".chart-box .scroll-wrap").forEach(el => {
+    let down = false, sx = 0, sl = 0;
+    el.addEventListener("mousedown", e => {
+      // left button only, and not on the native scrollbar below the content
+      if(e.button !== 0 || !el.classList.contains("grab") || e.clientY - el.getBoundingClientRect().top >= el.clientHeight) return;
+      e.preventDefault(); // stop the drag from selecting nearby text
+      el.focus({preventScroll: true}); // preventDefault also blocks click-to-focus; keep arrow-key scrolling
+      down = true; sx = e.pageX; sl = el.scrollLeft;
+    });
+    document.addEventListener("mouseup", () => { down = false; });
+    // e.buttons too: mouseup never arrives when the button is released outside the window
+    el.addEventListener("mousemove", e => {
+      if(down && (e.buttons & 1)) el.scrollLeft = sl - (e.pageX - sx);
+      else down = false;
+    });
+  }));
+</script>
+{{- end }}

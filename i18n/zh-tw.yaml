@@ -71,8 +71,8 @@ hrc_leg_hrm_core_zwift:
   other: "Garmin HRM-Pro → greenTEG CORE → Zwift"
 hrc_leg_garmin_watch_optical:
   other: "Garmin Fenix 8 光學（約 39min 後才開始）"
-hrc_hint_scroll:
-  other: "← 滑動 / 拖曳查看 →"
+chart_hint_scroll: # shared by hr-comparison and interval-power
+  other: "← 左右滑動 / 拖曳查看細節 →"
 hrc_hint_swim2:
   other: "← 滑動 / 拖曳 →  |  熱身 0–5min · 3×500m 約 5–32min · 12×25m 衝刺 約 32–41min · 緩和 約 41–44min"
 hrc_stat_avg_garmin_fenix:
@@ -157,8 +157,6 @@ ipw_leg_30s:
   other: "30 秒平滑功率"
 ipw_leg_band:
   other: "目標區間"
-ipw_hint_scroll:
-  other: "← 左右滑動 / 拖曳查看細節 →"
 ipw_set:
   other: "第"
 ipw_set_suffix:

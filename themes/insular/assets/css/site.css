@@ -729,6 +729,28 @@ html[lang="ja"] .art p { text-align: justify; text-justify: inter-character; }
 .art .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .nb) { color: var(--fg-0); font-weight: 600; }
 .art .chroma :is(.m, .mi, .mf, .mh, .mo, .mb) { color: var(--accent-2); }
 
+/* ---------- Chart shortcodes (hr-comparison, hr-trends, interval-power) ---------- */
+/* Shared card, legend, scroller and stat tiles; each shortcode keeps only its own layout. Chart.js loads from head/charts.html. */
+.art .chart-box { margin: 28px 0; }
+.art .chart-box .card { background: var(--bg-1); border: 1px solid var(--line); border-radius: var(--r-4); padding: 18px; }
+.art .chart-box .ct { font-family: var(--t-mono); font-size: .82rem; font-weight: 600; color: var(--fg-1); text-transform: uppercase; letter-spacing: .04em; }
+.art .chart-box .cs { font-size: .75rem; color: var(--fg-2); margin-top: 4px; }
+.art .chart-box .legend { display: flex; gap: 16px; margin-bottom: 10px; flex-wrap: wrap; align-items: center; }
+.art .chart-box .li { display: flex; align-items: center; gap: 6px; font-size: .78rem; color: var(--fg-2); }
+.art .chart-box .ldot { width: 14px; height: 3px; border-radius: 2px; }
+.art .chart-box .scroll-hint { font-size: .72rem; color: var(--fg-3); margin-bottom: 6px; }
+.art .chart-box .scroll-wrap { overflow-x: auto; overflow-y: hidden; border-radius: var(--r-3); -webkit-overflow-scrolling: touch; }
+.art .chart-box .scroll-wrap.grab { cursor: grab; }
+.art .chart-box .scroll-wrap.grab:active { cursor: grabbing; }
+.art .chart-box .scroll-wrap::-webkit-scrollbar { height: 5px; }
+.art .chart-box .scroll-wrap::-webkit-scrollbar-track { background: var(--bg-2); }
+.art .chart-box .scroll-wrap::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+.art .chart-box .stats { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.art .chart-box .stat { background: var(--bg-2); border-radius: var(--r-3); padding: 8px 12px; font-size: .74rem; color: var(--fg-2); }
+.art .chart-box .stat span { display: block; font-family: var(--t-mono); font-size: .98rem; font-weight: 700; color: var(--fg-0); margin-top: 2px; }
+.art .chart-box .stat.diff span { color: var(--accent); }
+.art .chart-box .note { font-size: .72rem; color: var(--fg-3); margin: 10px 0 0; font-style: italic; line-height: 1.5; }
+
 .art-foot {
   margin-top: 48px;
   padding-top: 32px;
@@ -1017,8 +1039,8 @@ html[lang^="zh"] .art blockquote,
 html[lang="ja"] .art blockquote,
 html[lang^="zh"] .page-content blockquote,
 html[lang="ja"] .page-content blockquote,
-html[lang^="zh"] .art .ipw .note,
-html[lang="ja"] .art .ipw .note,
+html[lang^="zh"] .art .chart-box .note,
+html[lang="ja"] .art .chart-box .note,
 html[lang^="zh"] .art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf),
 html[lang="ja"] .art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) { font-style: normal; }
 
@@ -1059,10 +1081,10 @@ html[lang="ja"] .art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) { font-style
   .art .slider .slider-track > * { margin-bottom: 24px; break-inside: avoid; } /* must outrank .art .slider img */
   .art .slider-dots { display: none; }
   .art .table-scroll { overflow: visible; }
-  /* hr-comparison charts are fixed-width canvases (up to ~3900px); Chart.js sizes them inline */
-  .art :is(.scroll-container, .ipw) canvas { width: 100% !important; height: auto !important; }
+  /* scrolling charts: hr-comparison canvases are fixed-width (up to ~3900px), interval-power's zoom is 2100px */
+  .art .chart-box .scroll-wrap { overflow: visible; }
+  .art .chart-box .scroll-wrap canvas { width: 100% !important; height: auto !important; }
   /* the canvas keeps its bitmap aspect ratio when printed, so let its box grow instead of clipping */
-  .art .ipw .cw { height: auto; }
-  .art .ipw .scroll-wrap { overflow: visible; }
+  .art .chart-box .scroll-wrap .cw { width: 100%; height: auto; }
   .art pre { overflow: visible; white-space: pre-wrap; overflow-wrap: anywhere; }
 }

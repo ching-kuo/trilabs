@@ -71,8 +71,8 @@ hrc_leg_hrm_core_zwift:
   other: "Garmin HRM-Pro → greenTEG CORE → Zwift"
 hrc_leg_garmin_watch_optical:
   other: "Garmin Fenix 8 Optical (started at ~39min)"
-hrc_hint_scroll:
-  other: "← scroll / drag to explore →"
+chart_hint_scroll: # shared by hr-comparison and interval-power
+  other: "← scroll / drag to inspect detail →"
 hrc_hint_swim2:
   other: "← scroll / drag →  |  Warmup 0–5min · 3×500m ~5–32min · 12×25m sprints ~32–41min · Cooldown ~41–44min"
 hrc_stat_avg_garmin_fenix:
@@ -157,8 +157,6 @@ ipw_leg_30s:
   other: "30s smoothed power"
 ipw_leg_band:
   other: "Target band"
-ipw_hint_scroll:
-  other: "← scroll / drag to inspect detail →"
 ipw_set:
   other: "Set "
 ipw_set_suffix:

@@ -8,5 +8,7 @@
     window.umamiConfig = { tag: 'bot-suspect' };
   }
 </script>
-<script defer src="https://stats.trilabs.dev/script.js" data-website-id="5fe57600-2067-40a9-bcc8-1168aa321f5a"></script>
+{{- /* async, not defer: a slow stats server would otherwise hold back DOMContentLoaded and the deferred Chart.js */}}
+<script async src="https://stats.trilabs.dev/script.js" data-website-id="5fe57600-2067-40a9-bcc8-1168aa321f5a"></script>
 {{ partial "head/schema.html" . }}
+{{ partial "head/charts.html" . }}

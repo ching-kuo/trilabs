@@ -71,8 +71,8 @@ hrc_leg_hrm_core_zwift:
   other: "Garmin HRM-Pro → greenTEG CORE → Zwift"
 hrc_leg_garmin_watch_optical:
   other: "Garmin Fenix 8 光学式（約39分から開始）"
-hrc_hint_scroll:
-  other: "← スクロール / ドラッグで確認 →"
+chart_hint_scroll: # shared by hr-comparison and interval-power
+  other: "← 左右にスクロール / ドラッグで詳細を確認 →"
 hrc_hint_swim2:
   other: "← スクロール / ドラッグ →  |  ウォームアップ 0–5min · 3×500m 約5–32min · 12×25m 疾走 約32–41min · クールダウン 約41–44min"
 hrc_stat_avg_garmin_fenix:
@@ -157,8 +157,6 @@ ipw_leg_30s:
   other: "30秒平滑パワー"
 ipw_leg_band:
   other: "目標レンジ"
-ipw_hint_scroll:
-  other: "← 左右にスクロール / ドラッグで詳細を確認 →"
 ipw_set:
   other: "Set "
 ipw_set_suffix:
