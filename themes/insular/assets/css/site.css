@@ -728,6 +728,9 @@ html[lang="ja"] .art p { text-align: justify; text-justify: inter-character; }
 .art .chroma :is(.s, .s1, .s2, .sb, .sa, .sc, .sd, .se, .sh, .si, .sx, .dl) { color: var(--accent); }
 .art .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .nb) { color: var(--fg-0); font-weight: 600; }
 .art .chroma :is(.m, .mi, .mf, .mh, .mo, .mb) { color: var(--accent-2); }
+.art .chroma .hl { display: block; min-width: 100%; width: max-content; background: var(--bg-3); } /* hl_lines; max-content so the band follows a long line when the block scrolls */
+.art .chroma .gd { background: color-mix(in srgb, var(--c-run) 22%, transparent); }  /* diff: removed line */
+.art .chroma .gi { background: color-mix(in srgb, var(--c-bike) 22%, transparent); } /* diff: added line */
 
 /* ---------- Chart shortcodes (hr-comparison, hr-trends, interval-power) ---------- */
 /* Shared card, legend, scroller and stat tiles; each shortcode keeps only its own layout. Chart.js loads from head/charts.html. */
@@ -1087,4 +1090,5 @@ html[lang="ja"] .art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) { font-style
   /* the canvas keeps its bitmap aspect ratio when printed, so let its box grow instead of clipping */
   .art .chart-box .scroll-wrap .cw { width: 100%; height: auto; }
   .art pre { overflow: visible; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .art .chroma .hl { width: auto; } /* let highlighted lines wrap like the rest of the printed block */
 }
