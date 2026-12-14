@@ -158,6 +158,9 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+  highlight:
+    # Classes instead of inline Monokai, so code colors follow the theme's light/dark tokens (site.css)
+    noClasses: false
   tableOfContents:
     startLevel: 2
     endLevel: 4

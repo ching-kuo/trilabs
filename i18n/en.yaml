@@ -130,3 +130,56 @@ slider_label:
   other: "Photo slider, swipe or scroll sideways for more"
 slider_dot:
   other: "Photo"
+# --- Interval power chart (interval-power shortcode) ---
+ipw_title:
+  other: "Dec 12 93 km Interval Ride — Raw Power vs 30s Smoothed"
+ipw_sub:
+  other: "3 × (20 on / 10 off) · Green band marks target zone; dashed lines mark Set 2 red lights"
+ipw_band_coach:
+  other: "140–160 W (Coach)"
+ipw_band_self:
+  other: "145–165 W (Personal)"
+ipw_view_fit:
+  other: "Overview"
+ipw_view_zoom:
+  other: "Zoom & Scroll"
+ipw_aria_band:
+  other: "Target zone"
+ipw_aria_zoom:
+  other: "Chart view"
+ipw_tip_raw:
+  other: "Raw"
+ipw_tip_30s:
+  other: "30s avg"
+ipw_leg_raw:
+  other: "Raw power (10s bins, >250 W peaks preserved)"
+ipw_leg_30s:
+  other: "30s smoothed power"
+ipw_leg_band:
+  other: "Target band"
+ipw_hint_scroll:
+  other: "← scroll / drag to inspect detail →"
+ipw_set:
+  other: "Set "
+ipw_set_suffix:
+  other: ""
+ipw_redlight:
+  other: "Red lights"
+ipw_stat_s1_coach:
+  other: "Set 1 Avg / NP"
+ipw_stat_s2_coach:
+  other: "Set 2 Avg / NP"
+ipw_stat_s3_coach:
+  other: "Set 3 Avg / NP"
+ipw_stat_inband_coach:
+  other: "1s time in 140–160 W"
+ipw_stat_s1_self:
+  other: "Set 1 1s / 30s"
+ipw_stat_s2_self:
+  other: "Set 2 1s / 30s"
+ipw_stat_s3_self:
+  other: "Set 3 1s / 30s"
+ipw_stat_inband_self:
+  other: "30s smoothed in 145–165 W"
+ipw_note:
+  other: "Source: Garmin FIT file (11,002 1s records). Plotted at 10s intervals preserving >250 W surges for smooth rendering; summary stats are computed from full 1s data."

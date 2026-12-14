@@ -723,6 +723,11 @@ html[lang="ja"] .art p { text-align: justify; text-justify: inter-character; }
   margin: 28px 0;
 }
 .art pre code { background: none; color: var(--fg-0); padding: 0; }
+/* Chroma syntax classes (markup.highlight.noClasses: false); tokens keep light/dark in sync */
+.art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) { color: var(--fg-2); font-style: italic; }
+.art .chroma :is(.s, .s1, .s2, .sb, .sa, .sc, .sd, .se, .sh, .si, .sx, .dl) { color: var(--accent); }
+.art .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .nb) { color: var(--fg-0); font-weight: 600; }
+.art .chroma :is(.m, .mi, .mf, .mh, .mo, .mb) { color: var(--accent-2); }
 
 .art-foot {
   margin-top: 48px;
@@ -1011,7 +1016,11 @@ html[lang="ja"] .art-head .lede,
 html[lang^="zh"] .art blockquote,
 html[lang="ja"] .art blockquote,
 html[lang^="zh"] .page-content blockquote,
-html[lang="ja"] .page-content blockquote { font-style: normal; }
+html[lang="ja"] .page-content blockquote,
+html[lang^="zh"] .art .ipw .note,
+html[lang="ja"] .art .ipw .note,
+html[lang^="zh"] .art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf),
+html[lang="ja"] .art .chroma :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) { font-style: normal; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 900px) {
@@ -1051,6 +1060,9 @@ html[lang="ja"] .page-content blockquote { font-style: normal; }
   .art .slider-dots { display: none; }
   .art .table-scroll { overflow: visible; }
   /* hr-comparison charts are fixed-width canvases (up to ~3900px); Chart.js sizes them inline */
-  .art .scroll-container canvas { width: 100% !important; height: auto !important; }
+  .art :is(.scroll-container, .ipw) canvas { width: 100% !important; height: auto !important; }
+  /* the canvas keeps its bitmap aspect ratio when printed, so let its box grow instead of clipping */
+  .art .ipw .cw { height: auto; }
+  .art .ipw .scroll-wrap { overflow: visible; }
   .art pre { overflow: visible; white-space: pre-wrap; overflow-wrap: anywhere; }
 }

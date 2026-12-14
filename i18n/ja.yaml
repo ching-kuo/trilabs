@@ -130,3 +130,56 @@ slider_label:
   other: "写真スライダー、横にスワイプまたはスクロールしてほかの写真を表示"
 slider_dot:
   other: "写真"
+# --- Interval power chart (interval-power shortcode) ---
+ipw_title:
+  other: "12/12 93 km インターバルライド — 生パワー vs 30秒平均"
+ipw_sub:
+  other: "20分 on / 10分 off × 3 · 緑帯が目標レンジ、点線が第2セットの信号待ち"
+ipw_band_coach:
+  other: "140–160 W（コーチ）"
+ipw_band_self:
+  other: "145–165 W（自己設定）"
+ipw_view_fit:
+  other: "全体"
+ipw_view_zoom:
+  other: "拡大スクロール"
+ipw_aria_band:
+  other: "目標ゾーン"
+ipw_aria_zoom:
+  other: "グラフの表示"
+ipw_tip_raw:
+  other: "生パワー"
+ipw_tip_30s:
+  other: "30秒平均"
+ipw_leg_raw:
+  other: "生パワー（10秒サンプル・250 W超のピーク保持）"
+ipw_leg_30s:
+  other: "30秒平滑パワー"
+ipw_leg_band:
+  other: "目標レンジ"
+ipw_hint_scroll:
+  other: "← 左右にスクロール / ドラッグで詳細を確認 →"
+ipw_set:
+  other: "Set "
+ipw_set_suffix:
+  other: ""
+ipw_redlight:
+  other: "信号待ち"
+ipw_stat_s1_coach:
+  other: "Set 1 平均 / NP"
+ipw_stat_s2_coach:
+  other: "Set 2 平均 / NP"
+ipw_stat_s3_coach:
+  other: "Set 3 平均 / NP"
+ipw_stat_inband_coach:
+  other: "1秒ごとの 140–160 W 滞在率"
+ipw_stat_s1_self:
+  other: "Set 1 1秒 / 30秒"
+ipw_stat_s2_self:
+  other: "Set 2 1秒 / 30秒"
+ipw_stat_s3_self:
+  other: "Set 3 1秒 / 30秒"
+ipw_stat_inband_self:
+  other: "30秒平滑の 145–165 W 滞在率"
+ipw_note:
+  other: "出典：Garmin FIT 元データ（1秒ごと 11,002 件）。表示軽量化のため10秒間隔でプロット（250 W以上のサージは保持）。集計値は全1秒データから算出。"

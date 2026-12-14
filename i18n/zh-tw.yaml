@@ -130,3 +130,56 @@ slider_label:
   other: "照片輪播，左右滑動或捲動查看更多"
 slider_dot:
   other: "照片"
+# --- Interval power chart (interval-power shortcode) ---
+ipw_title:
+  other: "12/12 93 km 間歇騎乘 — 原始功率 vs 30 秒平滑"
+ipw_sub:
+  other: "20 on / 10 off × 3 · 淺綠帶為目標區間，虛線為第 2 組紅綠燈停等"
+ipw_band_coach:
+  other: "140–160 W（教練）"
+ipw_band_self:
+  other: "145–165 W（自抓）"
+ipw_view_fit:
+  other: "全景"
+ipw_view_zoom:
+  other: "放大捲動"
+ipw_aria_band:
+  other: "目標區間"
+ipw_aria_zoom:
+  other: "圖表檢視"
+ipw_tip_raw:
+  other: "原始功率"
+ipw_tip_30s:
+  other: "30 秒平均"
+ipw_leg_raw:
+  other: "原始功率（10s 取樣，保留 >250 W 爆衝）"
+ipw_leg_30s:
+  other: "30 秒平滑功率"
+ipw_leg_band:
+  other: "目標區間"
+ipw_hint_scroll:
+  other: "← 左右滑動 / 拖曳查看細節 →"
+ipw_set:
+  other: "第"
+ipw_set_suffix:
+  other: "組"
+ipw_redlight:
+  other: "紅燈"
+ipw_stat_s1_coach:
+  other: "第 1 組 平均 / NP"
+ipw_stat_s2_coach:
+  other: "第 2 組 平均 / NP"
+ipw_stat_s3_coach:
+  other: "第 3 組 平均 / NP"
+ipw_stat_inband_coach:
+  other: "每秒在 140–160 W 內"
+ipw_stat_s1_self:
+  other: "第 1 組 每秒 / 30s"
+ipw_stat_s2_self:
+  other: "第 2 組 每秒 / 30s"
+ipw_stat_s3_self:
+  other: "第 3 組 每秒 / 30s"
+ipw_stat_inband_self:
+  other: "30 秒平滑在 145–165 W 內"
+ipw_note:
+  other: "資料來源：Garmin FIT 原始檔（11,002 筆每秒紀錄）。為維持網頁流暢度以每 10 秒取樣繪製，並保留 250 W 以上峰值；統計數字以完整每秒資料計算。"
