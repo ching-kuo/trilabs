@@ -133,6 +133,16 @@ A quick note on the tool. [garmin-py](https://github.com/ching-kuo/garmin-py) is
 
 When I started using Claude in March this year, I wanted to bring my Garmin data in. My first test in April only pulled the activity list and heart rate zones. In May I tried creating a workout from Claude and scheduling it on the calendar. Later, I used it to look into a single question: why climbing felt easier than riding on the flat. This ride was the first time I used it for a full "plan vs actual" comparison.
 
+### Turning it into a dashboard
+
+Besides checking rides against the plan, you can ask Claude to turn a stretch of data into a one-page dashboard. Lots of people in the community have been sharing these lately, so I had Claude use garmin-py to pull my last 28 days of training volume, sleep score, HRV and resting heart rate into a single HTML page. If you want to try it, you can ask something like:
+
+> Use garmin-py to pull my activities, sleep score, HRV and resting heart rate for the last 28 days and build a one-page HTML dashboard. Also add a recovery-only view that's easy to screenshot and share.
+
+{{< figure src="recovery-dashboard.webp" alt="Dark 28-day training dashboard screenshot showing, from top to bottom, trend lines for sleep score, HRV (7-day average and nightly) and resting heart rate" caption="A 28-day dashboard Claude built from garmin-py data. This is the recovery view, made for screenshots." >}}
+
+Days with missing data are marked "No data" (sleep and HRV for 12/15 hadn't synced yet) instead of being filled in. Still, check the numbers against Garmin Connect before you share.
+
 ### What's good and what's limited
 
 **Good**
