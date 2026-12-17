@@ -8,6 +8,6 @@
     {{ with site.Params.social.strava }} · <a href="{{ . }}" rel="me noopener" target="_blank">STRAVA</a>{{ end }}
     {{ with site.Params.footer.customText }} · {{ . }}{{ end -}}
   </span>
-  {{- /* Required by the Amazon Associates operating agreement on every page. */ -}}
-  <small style="flex-basis: 100%; font-size: 11px;">{{ T "amazonAssociateDisclosure" }}</small>
+  {{- /* Content license (see LICENSE-CONTENT), then the disclosure the Amazon Associates agreement requires on every page. */ -}}
+  <small style="flex-basis: 100%; font-size: 11px;">{{ T "contentLicense" | safeHTML }}<br>{{ T "amazonAssociateDisclosure" }}</small>
 </footer>

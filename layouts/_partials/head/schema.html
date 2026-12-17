@@ -27,7 +27,8 @@
       "author" (dict "@type" "Person" "name" (site.Params.author | default site.Title))
       "datePublished" ($.Date.Format "2006-01-02")
       "publisher" (dict "@type" "Organization" "name" site.Title)
-      "url" $.Permalink -}}
+      "url" $.Permalink
+      "license" "https://creativecommons.org/licenses/by-nc-sa/4.0/" -}}
   {{- with .rating -}}{{- $schema = merge $schema (dict "reviewRating" (dict "@type" "Rating" "ratingValue" (printf "%v" .) "bestRating" "5" "worstRating" "1")) -}}{{- end -}}
   {{- /* safeJS: inside <script type="application/ld+json"> Go's html/template treats the
        body as a JS value and would re-encode the jsonify string into a quoted, escaped

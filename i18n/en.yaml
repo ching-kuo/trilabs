@@ -41,6 +41,8 @@ notFoundTitle:
   other: "Page not found"
 notFoundBody:
   other: "The page you were looking for has moved or no longer exists."
+contentLicense:
+  other: 'Text and photos licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a> unless otherwise noted. Code under the <a href="https://github.com/ching-kuo/trilabs/blob/main/LICENSE" rel="noopener" target="_blank">MIT License</a>.'
 amazonAssociateDisclosure:
   other: "As an Amazon Associate, Tri Labs earns from qualifying purchases."
 

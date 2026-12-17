@@ -41,6 +41,8 @@ notFoundTitle:
   other: "頁面不存在"
 notFoundBody:
   other: "你尋找的頁面可能已經被搬走或刪除了。"
+contentLicense:
+  other: '除另有註明外，文字與照片採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a> 授權，程式碼採用 <a href="https://github.com/ching-kuo/trilabs/blob/main/LICENSE" rel="noopener" target="_blank">MIT 授權</a>。'
 amazonAssociateDisclosure:
   other: "作為 Amazon 聯盟會員，Tri Labs 會從符合資格的購買中賺取收入。"
 

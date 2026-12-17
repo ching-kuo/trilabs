@@ -1,0 +1,19 @@
+Tri Labs content license
+
+Except where otherwise noted, the written content and original photos of
+Tri Labs (https://trilabs.dev, the files under content/) are copyright (c) 2026
+Ching Kuo and licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+To attribute, credit "Ching Kuo, Tri Labs (trilabs.dev)" and link to the
+original post.
+
+Not covered by this license:
+- Third-party material, such as official race photos, app and website
+  screenshots, product images, and quoted text. These remain the property of
+  their owners.
+- Code. Code snippets in posts and the site's source code (layouts,
+  shortcodes, assets, and themes/insular) are licensed under the MIT License;
+  see LICENSE.
+- themes/stack, a git submodule of hugo-theme-stack, which has its own license.

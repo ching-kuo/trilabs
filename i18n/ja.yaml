@@ -41,6 +41,8 @@ notFoundTitle:
   other: "ページが見つかりません"
 notFoundBody:
   other: "お探しのページは移動または削除された可能性があります。"
+contentLicense:
+  other: '特記のない限り、文章と写真は <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>、コードは <a href="https://github.com/ching-kuo/trilabs/blob/main/LICENSE" rel="noopener" target="_blank">MIT ライセンス</a>で提供しています。'
 amazonAssociateDisclosure:
   other: "Amazonのアソシエイトとして、Tri Labsは適格販売により収入を得ています。"
 
