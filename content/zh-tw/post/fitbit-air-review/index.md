@@ -17,7 +17,7 @@ review:
 
 **結論：** Fitbit Air（$99.99、12g、無螢幕）是一支 24 小時配戴的健康手環，睡眠分期比 Garmin 準，手腕靜止時光學心率也很穩——對比 Garmin HRM-Pro 胸帶，室內騎車 MAE 0.41 bpm、戶外 0.72 bpm。它沒有螢幕也沒有 GPS，當不了訓練主力，游泳入水後 4–5 分鐘熱身段讀數也會飄；但作為 24 小時不斷線的副腕帶，或不愛戴運動錶的人的主力裝置，以這個價位來說很值得推薦。
 
-購買連結：[Amazon.com](https://amzn.to/4eUfxOr) · [Amazon JP](https://amzn.to/4eBLOsv) · [蝦皮](https://s.shopee.tw/30lmD3dgqk)
+購買連結：[Amazon JP](https://amzn.to/4eBLOsv) · [蝦皮](https://s.shopee.tw/30lmD3dgqk)
 
 ---
 

@@ -191,10 +191,6 @@ imageCaption: "右邊是裝滿水搖勻、可以喝的樣子；左邊那瓶是�
 - 麥芽糊精   ¥2290 / 3kg   https://amzn.to/4vJGvOp
 - 果糖       ¥1812 / 1kg   https://amzn.to/4oriI3f
 
-[美國 en — Amazon US]
-- 麥芽糊精   US$0.35 / oz   https://amzn.to/4e8csKn
-- 果糖       US$0.77 / oz   https://amzn.to/4egjlrW
-
 [市售比較對象]
 
 zh-tw（本篇）：以能量膠為主（NT$70–100/條、20–30g 碳水）；碳水沖泡飲僅少數，如 32Gi 競賽能量飲 Race Pro 900g 約 NT$1,500（官網 https://www.monkeyway.net/32gi）。台灣無 Maurten 正式代理。

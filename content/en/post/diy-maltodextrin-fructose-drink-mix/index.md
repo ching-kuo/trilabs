@@ -94,7 +94,7 @@ This is where mixing your own really pays off. First, ingredient prices (US, Ama
 | Fructose | ~$0.77 / oz | ~$0.027 |
 | Table salt | negligible | — |
 
-(These are mid-size Amazon packs — buy in bigger bulk and the per-gram cost drops further. Links at the end.)
+(These are mid-size Amazon packs — buy in bigger bulk and the per-gram cost drops further. The links at the end go to Amazon JP.)
 
 Cost per bottle:
 
@@ -117,10 +117,10 @@ So in the US the gap is smaller than you might expect — roughly half — becau
 
 ### Where to buy the ingredients
 
-The ingredients I use (Amazon):
+The ingredients I use (Amazon JP):
 
-- Maltodextrin (food grade): https://amzn.to/4e8csKn
-- Fructose: https://amzn.to/4egjlrW
+- Maltodextrin (food grade): https://amzn.to/4vJGvOp
+- Fructose: https://amzn.to/4oriI3f
 
 <small>These are affiliate links — buying through them may earn me a small commission at no extra cost to you.</small>
 
@@ -147,7 +147,7 @@ It's simple. A few things that matter:
 - **This isn't medical or nutrition advice**: gut tolerance varies a lot between people. Start low, test it in training, and never try a new mix for the first time on race day.
 - **High concentration goes hypertonic**: past ~90g of carbs the drink gets concentrated, and without enough water it can upset your stomach.
 - **Hygiene**: keep your dry powder sealed and dry, and don't let mixed drink sit in the heat for long.
-- **Commercial products still have their place**: I've used [Maurten](https://amzn.to/3S02iTE) and [Precision Fuel & Hydration](https://amzn.to/3QHWePd) too, and honestly they taste better than what I mix — plus the hydrogel tech, ready-made electrolytes and flavors, and the tear-and-go convenience on race day are things you can't replicate at home. They just cost a lot more. My split: use them for races and race-prep fueling, mix my own for everyday training.
+- **Commercial products still have their place**: I've used [Maurten](https://amzn.to/4eJ2aRa) and [Precision Fuel & Hydration](https://amzn.to/3Qf7JNX) too, and honestly they taste better than what I mix — plus the hydrogel tech, ready-made electrolytes and flavors, and the tear-and-go convenience on race day are things you can't replicate at home. They just cost a lot more. My split: use them for races and race-prep fueling, mix my own for everyday training.
 - **I haven't ditched commercial gels either**: in training, especially run sessions, I still carry gels. A powder needs a bottle and you have to drink it on the move, which is a pain running; a gel goes in a pocket and you're off. So: self-mixed drink for the bike and long sessions, gels for the run.
 
 ---

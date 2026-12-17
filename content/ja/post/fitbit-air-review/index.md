@@ -17,7 +17,7 @@ review:
 
 **結論：** Fitbit Air（16,800円・12g・画面なし）は24時間つけっぱなしのヘルスバンドで、睡眠の精度は Garmin より高く、手首が静止していれば光学式心拍も正確——Garmin HRM-Pro 胸ストラップ比でインドアバイク MAE 0.41 bpm、アウトドア 0.72 bpm。画面も GPS もないのでトレーニングの主力機にはならず、スイムは入水後4〜5分のウォームアップで読みがぶれるが、24時間の相棒バンドとして、あるいはスポーツウォッチが苦手な人の主力機として、この価格なら十分におすすめできる。
 
-購入：[Amazon JP](https://amzn.to/4eBLOsv) · [Amazon.com](https://amzn.to/4eUfxOr)
+購入：[Amazon JP](https://amzn.to/4eBLOsv)
 
 ---
 

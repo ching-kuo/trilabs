@@ -17,7 +17,7 @@ review:
 
 **Verdict:** The Fitbit Air ($99.99, 12g, no screen) is a 24/7 health band that tracks sleep more accurately than Garmin and holds optical heart rate tight when the wrist is still — MAE 0.41 bpm indoor cycling and 0.72 bpm outdoor against a Garmin HRM-Pro chest strap. It won't replace a training watch (no screen, no GPS) and swim warm-up readings wander for the first 4–5 minutes, but as an always-on companion band — or a primary device for people who dislike sports watches — it's an easy recommend at the price.
 
-Buy: [Amazon.com](https://amzn.to/4eUfxOr) · [Amazon JP](https://amzn.to/4eBLOsv)
+Buy: [Amazon JP](https://amzn.to/4eBLOsv)
 
 ---
 

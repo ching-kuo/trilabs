@@ -203,7 +203,7 @@ For my current rotation, the Superblast 3 fits better — and the long run confi
 
 ## Where to Buy
 
-ASICS Superblast 3: [Amazon US](https://amzn.to/3S8ymEN)
+ASICS Superblast 3: [Amazon JP](https://amzn.to/4vHmRmi)
 
 <small>This is an affiliate link — buying through it may earn me a small commission at no extra cost to you.</small>
 
