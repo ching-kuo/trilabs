@@ -1,7 +1,7 @@
 home:
   other: "首頁"
 siteTagline:
-  other: "用工程思維打造 Sub-10 鐵人三項之路"
+  other: "用工程思維打造 Sub-11 鐵人三項之路"
 search:
   other: "搜尋"
 searchLede:
@@ -41,6 +41,8 @@ notFoundTitle:
   other: "頁面不存在"
 notFoundBody:
   other: "你尋找的頁面可能已經被搬走或刪除了。"
+amazonAssociateDisclosure:
+  other: "作為 Amazon 聯盟會員，Tri Labs 會從符合資格的購買中賺取收入。"
 
 # --- HR comparison chart (hr-comparison shortcode) ---
 hrc_title_swim1:

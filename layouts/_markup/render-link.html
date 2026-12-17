@@ -1,0 +1,38 @@
+{{- /* Copy of Hugo v0.172.3's embedded render-link.html (used automatically before this override existed),
+  plus rel="sponsored" and Umami click-event attributes on affiliate links. Re-sync if Hugo changes its copy. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $href := $u.String -}}
+{{- if strings.HasPrefix .Destination "#" -}}
+	{{- $href = printf "%s#%s" .PageInner.RelPermalink $u.EscapedFragment -}}
+{{- else if and $href (not $u.IsAbs) (not (strings.HasPrefix .Destination "//")) -}}
+	{{- $path := strings.TrimPrefix "./" $u.Path -}}
+	{{- with or
+		($.PageInner.GetPage $path)
+		($.PageInner.Resources.Get $path)
+		(resources.Get $path)
+	-}}
+		{{- $href = .RelPermalink -}}
+		{{- with $u.RawQuery -}}
+			{{- $href = printf "%s?%s" $href . -}}
+		{{- end -}}
+		{{- with $u.EscapedFragment -}}
+			{{- $href = printf "%s#%s" $href . -}}
+		{{- end -}}
+	{{- end -}}
+{{- else if $u.IsAbs -}}
+	{{- if not (eq $u.Scheme "javascript" "vbscript" "file" "data") -}}
+		{{- $href = $href | safeURL -}}
+	{{- end -}}
+{{- end -}}
+{{- $host := lower $u.Hostname -}}
+{{- $store := "" -}}
+{{- if in $host "shopee.tw" -}}
+	{{- $store = "shopee" -}}
+{{- else if or (eq $host "coupa.ng") (in $host "coupang") -}}
+	{{- $store = "coupang" -}}
+{{- else if or (eq $host "amzn.to" "amzn.asia" "link.amazon") (in $host "amazon.co.jp") -}}
+	{{- $store = "amazon" -}}
+{{- end -}}
+<a href="{{ $href }}" {{- with .Title }} title="{{ . }}" {{- end }}
+	{{- with $store }} rel="sponsored noopener" data-umami-event="affiliate-click" data-umami-event-store="{{ . }}" data-umami-event-article="{{ with $.PageInner.Slug }}{{ . }}{{ else }}{{ with $.PageInner.File }}{{ .ContentBaseName }}{{ end }}{{ end }}" data-umami-event-lang="{{ $.PageInner.Language.Lang }}" {{- end }}>{{ .Text }}</a>
+{{- /**/ -}}

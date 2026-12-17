@@ -41,6 +41,8 @@ notFoundTitle:
   other: "Page not found"
 notFoundBody:
   other: "The page you were looking for has moved or no longer exists."
+amazonAssociateDisclosure:
+  other: "As an Amazon Associate, Tri Labs earns from qualifying purchases."
 
 # --- HR comparison chart (hr-comparison shortcode) ---
 hrc_title_swim1:

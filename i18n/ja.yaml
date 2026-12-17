@@ -41,6 +41,8 @@ notFoundTitle:
   other: "ページが見つかりません"
 notFoundBody:
   other: "お探しのページは移動または削除された可能性があります。"
+amazonAssociateDisclosure:
+  other: "Amazonのアソシエイトとして、Tri Labsは適格販売により収入を得ています。"
 
 # --- HR comparison chart (hr-comparison shortcode) ---
 hrc_title_swim1:
