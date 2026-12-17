@@ -21,7 +21,7 @@ review:
 
 *ASICS Superblast 3 — 上層 FF LEAP，下層 FF BLAST+*
 
-之前日常訓練主要穿 Megablast 跟 Superblast 2 在跑。Megablast 其實蠻有趣的，但有個問題：Z2 輕鬆跑的時候很容易不自覺越跑越快。Superblast 3 出來之後換了新的泡棉配置、堆疊高度也多了一點，就想試試看能不能更好地應付日常的訓練量。
+之前日常訓練主要穿 Megablast（[蝦皮](https://s.shopee.tw/1qeRgWEGqO) · [Amazon JP](https://link.amazon/B071YZadC)）跟 Superblast 2 在跑。Megablast 其實蠻有趣的，但有個問題：Z2 輕鬆跑的時候很容易不自覺越跑越快。Superblast 3 出來之後換了新的泡棉配置、堆疊高度也多了一點，就想試試看能不能更好地應付日常的訓練量。
 
 跑完一次閾值訓練跟一次 2.5 小時的漸進長跑後，我覺得可以。Superblast 3 比 Superblast 2 跟 Megablast 都更軟、更有緩衝感、也更全能。它不是 ASICS 陣容裡最有速度感的鞋，但其實是最實用的一雙。
 

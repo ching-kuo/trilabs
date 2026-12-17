@@ -52,7 +52,7 @@ The good news: re-adaptation is much faster than the initial decay. After 10 day
 
 A fundamental problem with heat acclimatization training: how do you know you're "hot enough"? Feel alone isn't reliable. Wearing heavy training clothes and feeling hot doesn't mean your core temperature is actually in the adaptation zone. The reverse is also true — sometimes core temp is already elevated but perceived effort hasn't caught up.
 
-The CORE sensor clips onto a chest strap and monitors core temperature and **Heat Strain Index (HSI)** in real time. HSI combines core and skin temperature into a single 0--10 score that quantifies the body's current cooling load. The signal feeds straight to a Garmin or Wahoo.
+The [CORE sensor](https://s.shopee.tw/gSUIV1asv) clips onto a chest strap and monitors core temperature and **Heat Strain Index (HSI)** in real time. HSI combines core and skin temperature into a single 0--10 score that quantifies the body's current cooling load. The signal feeds straight to a Garmin or Wahoo.
 
 ![CORE sensor (top) and Garmin HRM chest strap (bottom) — the CORE clips onto the strap](core_sensor.webp)
 
@@ -78,11 +78,13 @@ Training at Tokyo room temperature on the indoor trainer or running outside isn'
 
 [CORE's official training suit](https://corebodytemp.com/products/core-suit), 100% Polypropylene, 65 g/m² fabric weight, designed specifically for heat acclimatization. The material is tight-fitting and holds heat well. I'm 177 cm and got size M — CORE says M fits up to 180 cm, but it actually feels big on me. S might be better (S is listed for up to 172 cm; I'm right on the boundary).
 
-**3M 4510 Protective Coverall**
+**3M 4510 Protective Coverall** ([Amazon JP](https://link.amazon/B0eO9uyGD) · [Shopee (TW)](https://s.shopee.tw/7fcEdIPucB))
 
 This one was an accidental find. The CORE suit package didn't arrive initially, so I went looking for a substitute and bought this industrial protective coverall. Turns out the heat retention is very similar — same Polypropylene material, 47 g/m² (lighter than the CORE suit's 65 g/m²), but in actual training the thermal effect is about the same. Much cheaper too. Solid cost-performance alternative.
 
 ![Left: 3M 4510 (47 g/m²) Right: CORE Heat Training Suit (65 g/m²) — same material, slight weight difference](suits_comparison.webp)
+
+<small>The CORE sensor and 3M 4510 links are affiliate links. Buying through them may earn me a small commission at no extra cost to you.</small>
 
 Running outdoors in a white industrial coverall gets you some very confused stares from pedestrians. I guess that's part of the acclimatization too — you get used to not caring.
 

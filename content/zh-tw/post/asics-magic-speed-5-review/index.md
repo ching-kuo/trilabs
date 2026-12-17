@@ -70,7 +70,7 @@ Magic Speed 這個系列我以前沒穿過，不過看過去幾代的規格，�
 {{< figure src="ms5_weight_right.webp" alt="ASICS Magic Speed 5 寬楦版右腳秤重：198.5 g" caption="右腳實測 198.5 g，左右腳相差 3 g。" >}}
 {{< /slider >}}
 
-實際上電子秤（TANITA KJ-114）量這雙 **27.0 cm 寬楦版** 的結果蠻漂亮的：**左腳 195.5 g、右腳 198.5 g**（左右腳差 3 g）。ASICS 官方標示的 196 g 就是以 27.0 cm 為基準，原本以為寬楦版用料多一點會破 200 g，結果兩腳都壓在 200 g 以內，幾乎貼著官方數字。對比我自己的同尺寸 Superblast 3（實測左腳 231 g、右腳 233 g），單腳輕了大約 34–35 g，拿在手上的差異其實很明顯。
+實際上電子秤（[TANITA KJ-114](https://s.shopee.tw/5qAaRt2twi)）量這雙 **27.0 cm 寬楦版** 的結果蠻漂亮的：**左腳 195.5 g、右腳 198.5 g**（左右腳差 3 g）。ASICS 官方標示的 196 g 就是以 27.0 cm 為基準，原本以為寬楦版用料多一點會破 200 g，結果兩腳都壓在 200 g 以內，幾乎貼著官方數字。對比我自己的同尺寸 Superblast 3（實測左腳 231 g、右腳 233 g），單腳輕了大約 34–35 g，拿在手上的差異其實很明顯。
 
 ---
 
@@ -138,7 +138,7 @@ Magic Speed 這個系列我以前沒穿過，不過看過去幾代的規格，�
 - **腳感明顯偏硬、長距離緩震不足**：跟 Superblast 3 比硬很多，緩震也略遜於 Megablast，距離拉長後對雙腳的保護性比較有限。
 - **推進感還是跟頂級比賽鞋有區隔**：下層用的是偏耐用的 FF BLAST+，而非 Metaspeed 的 FF TURBO PLUS，定位還是偏向速度訓練鞋。
 
-如果可以接受偏硬、專攻間歇的取捨，可以直接比價看看目前尺碼與折扣：[蝦皮](https://s.shopee.tw/2Vty7Fh337) · [Amazon JP](https://link.amazon/B04dInrD2)
+如果可以接受偏硬、專攻間歇的取捨，可以直接比價看看目前尺碼與折扣：[蝦皮](https://s.shopee.tw/2Vty7Fh337) · [Amazon JP](https://link.amazon/B04dInrD2) · [酷澎](https://coupa.ng/crZNo6)
 
 ---
 
@@ -156,12 +156,12 @@ Magic Speed 這個系列我以前沒穿過，不過看過去幾代的規格，�
 - 預算充足、主要都是在馬路上跑 tempo 與較長間歇，希望緩震保護更好的人（這種情況直接買 Megablast 體感會更好）。
 
 **以我自己穿過的 ASICS 訓練鞋來分類的話，其實蠻好選的：**
-- **預算考量萬金油**：**Novablast**，日常慢跑跟吃訓練量最實惠。
-- **預算無限萬金油**：**Megablast**（NT$6,680），只要配速控制得好其實最全面，長距離跟馬路 tempo／間歇都能吃，緩震保護也比 Magic Speed 5 更好（缺點就是跑長距離很容易不小心越跑越快）。
+- **預算考量萬金油**：**Novablast**（[蝦皮](https://s.shopee.tw/2Vu8TVGgyE) · [Amazon JP](https://link.amazon/B0fCOvH3f) · [酷澎](https://coupa.ng/crZNqQ)），日常慢跑跟吃訓練量最實惠。
+- **預算無限萬金油**：**Megablast**（NT$6,680；[蝦皮](https://s.shopee.tw/1qeRgWEGqO) · [Amazon JP](https://link.amazon/B071YZadC)），只要配速控制得好其實最全面，長距離跟馬路 tempo／間歇都能吃，緩震保護也比 Magic Speed 5 更好（缺點就是跑長距離很容易不小心越跑越快）。
 - **長距離舒適**：**Superblast 3**（NT$5,980），日常 Z2–Z3 吃量跟長跑保護最舒服，隔天腿的負擔低蠻多的。
 - **間歇 / tempo**：**Magic Speed 5**（NT$5,080），專攻操場間歇跟速度課表，CP 值高。
 
-確定是你的菜的話，這裡可以查最新庫存與價格：[蝦皮](https://s.shopee.tw/2Vty7Fh337) · [Amazon JP](https://link.amazon/B04dInrD2)
+確定是你的菜的話，這裡可以查最新庫存與價格：[蝦皮](https://s.shopee.tw/2Vty7Fh337) · [Amazon JP](https://link.amazon/B04dInrD2) · [酷澎](https://coupa.ng/crZNo6)
 
 ---
 
@@ -176,7 +176,7 @@ Magic Speed 5 把重量壓進 200 g 內、把厚度從 4 代的 43.5 mm 降回 3
 ## 哪裡買
 
 - **我實際買的規格與尺寸**：ASICS Magic Speed 5 **寬楦版 27.0 cm**（平常穿 ASICS 27.0 cm 一般楦，這雙寬楦 true to size、合腳且前掌空間略大一點；實測左腳 195.5 g、右腳 198.5 g）。
-- **購買連結**：[蝦皮（台灣通路）](https://s.shopee.tw/2Vty7Fh337) · [Amazon JP](https://link.amazon/B04dInrD2)
+- **購買連結**：[蝦皮（台灣通路）](https://s.shopee.tw/2Vty7Fh337) · [Amazon JP](https://link.amazon/B04dInrD2) · [酷澎](https://coupa.ng/crZNo6)
 
 <small>文章更新與價格檢查日期：2026 年 12 月 11 日。以上為聯盟行銷連結，透過連結購買我可能獲得少量回饋，不影響你的購買價格。</small>
 

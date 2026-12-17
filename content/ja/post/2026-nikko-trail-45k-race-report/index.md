@@ -77,11 +77,13 @@ image: toshogu_autumn.webp
 
 ## 装備と実際の使用感
 
-- **シューズ：Hoka Speedgoat 7**：グリップはかなり良好でした。5mm の lug が泥道でもしっかり効いてくれましたが、自分としては転倒が怖かったので、ぬかるんだ下りは慎重に歩きました。
-- **ウェア・レインギア：Arc'teryx Shakedry Jacket、Montbell Storm Cruiser レインパンツ、150 merino legging＋ショーツ**：Shakedry は走っていても全く蒸れず快適でした。環境面の理由で廃盤になってしまったのが惜しいところです。レインパンツは必携品なので持参しましたが、そこまで強い雨にはならず、下半身は終始 150 merino legging にショーツのままで走りました。
-- **ザック：Salomon ADV Skin 12**：4〜5 年以上使っているかなり古いモデルです。1L の水分と必携品、固形補給食をたっぷり入れても十分収まり、まだ少し余裕があるくらいでした。
+- **シューズ：[Hoka Speedgoat 7](https://link.amazon/B0c9lRXHq)**：グリップはかなり良好でした。5mm の lug が泥道でもしっかり効いてくれましたが、自分としては転倒が怖かったので、ぬかるんだ下りは慎重に歩きました。
+- **ウェア・レインギア：Arc'teryx Shakedry Jacket、[Montbell Storm Cruiser レインパンツ](https://link.amazon/B0cwtoGrR)、150 merino legging＋ショーツ**：Shakedry は走っていても全く蒸れず快適でした。環境面の理由で廃盤になってしまったのが惜しいところです。レインパンツは必携品なので持参しましたが、そこまで強い雨にはならず、下半身は終始 150 merino legging にショーツのままで走りました。
+- **ザック：[Salomon ADV Skin 12](https://link.amazon/B05o4YBfz)**：4〜5 年以上使っているかなり古いモデルです。1L の水分と必携品、固形補給食をたっぷり入れても十分収まり、まだ少し余裕があるくらいでした。
 
 ![雨の中、Arc'teryx Shakedry に Salomon ADV Skin 12 と 150 merino legging。雨のトレイルはなかなかつらい](shakedry_rain.webp)
+
+<small>上記はアフィリエイトリンクです。リンク経由で購入いただくと、購入価格は変わらず、私に少額の手数料が入ることがあります。</small>
 
 ## 補給
 

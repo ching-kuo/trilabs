@@ -70,7 +70,7 @@ A few numbers stand out right away:
 {{< figure src="ms5_weight_right.webp" alt="ASICS Magic Speed 5 Wide right shoe weight on scale: 198.5 g" caption="Right shoe measured 198.5 g, a 3 g difference between left and right." >}}
 {{< /slider >}}
 
-On my TANITA KJ-114 scale, my **27.0 cm Wide** pair came in at **195.5 g left and 198.5 g right** (a 3 g difference). ASICS lists 196 g for 27.0 cm, so I expected the Wide version to creep over 200 g with the extra upper material. Both shoes stayed under 200 g and right on the official spec. Compared to my same-size Superblast 3 (231 g left, 233 g right), it is 34–35 g lighter per shoe, and you feel that immediately in hand.
+On my [TANITA KJ-114](https://s.shopee.tw/5qAaRt2twi) scale, my **27.0 cm Wide** pair came in at **195.5 g left and 198.5 g right** (a 3 g difference). ASICS lists 196 g for 27.0 cm, so I expected the Wide version to creep over 200 g with the extra upper material. Both shoes stayed under 200 g and right on the official spec. Compared to my same-size Superblast 3 (231 g left, 233 g right), it is 34–35 g lighter per shoe, and you feel that immediately in hand.
 
 ---
 
@@ -135,7 +135,7 @@ In short, **it pairs cleanly with the Superblast 3**. One covers long-distance p
 - **Noticeably firm with limited long-run cushioning:** Much firmer than the Superblast 3 and less cushioned than the Megablast, so leg protection tapers off as distance grows.
 - **Less explosive than top-tier racers:** The firmer FF BLAST+ bottom layer keeps it in speed-trainer territory rather than matching the FF TURBO PLUS pop of the Metaspeed line.
 
-If those trade-offs work for your speed days, you can check current pricing and stock here: [Amazon JP](https://link.amazon/B04dInrD2) · [Shopee (TW)](https://s.shopee.tw/2Vty7Fh337)
+If those trade-offs work for your speed days, you can check current pricing and stock here: [Amazon JP](https://link.amazon/B04dInrD2) · [Shopee (TW)](https://s.shopee.tw/2Vty7Fh337) · [Coupang (TW)](https://coupa.ng/crZNo6)
 
 ---
 
@@ -153,12 +153,12 @@ If those trade-offs work for your speed days, you can check current pricing and 
 - Runners with the budget for a Megablast who mostly do longer road tempo and interval sessions and want extra cushioning.
 
 **Based on the ASICS trainers I've personally run in, the lineup breaks down simply:**
-- **Budget do-it-all:** **Novablast**, the most cost-effective pick for daily miles.
-- **No-budget-limit do-it-all:** **Megablast** ($225 / €240 / ¥27,500 / NT$6,680), the most well-rounded option if you control your pace, handling both long runs and road tempo/intervals with better cushioning than the Magic Speed 5 (just easy to accidentally run too fast on long runs).
+- **Budget do-it-all:** **Novablast** ([Amazon JP](https://link.amazon/B0fCOvH3f) · [Shopee (TW)](https://s.shopee.tw/2Vu8TVGgyE) · [Coupang (TW)](https://coupa.ng/crZNqQ)), the most cost-effective pick for daily miles.
+- **No-budget-limit do-it-all:** **Megablast** ($225 / €240 / ¥27,500 / NT$6,680; [Amazon JP](https://link.amazon/B071YZadC) · [Shopee (TW)](https://s.shopee.tw/1qeRgWEGqO)), the most well-rounded option if you control your pace, handling both long runs and road tempo/intervals with better cushioning than the Magic Speed 5 (just easy to accidentally run too fast on long runs).
 - **Long-run comfort:** **Superblast 3** ($210 / €220 / ¥26,400 / NT$5,980), the easiest on the legs for Z2–Z3 volume and long runs.
 - **Intervals and tempo:** **Magic Speed 5** ($180 / €190 / ¥19,800 / NT$5,080), focused on track intervals and speed workouts with high value.
 
-Check current stock and sizes: [Amazon JP](https://link.amazon/B04dInrD2) · [Shopee (TW)](https://s.shopee.tw/2Vty7Fh337)
+Check current stock and sizes: [Amazon JP](https://link.amazon/B04dInrD2) · [Shopee (TW)](https://s.shopee.tw/2Vty7Fh337) · [Coupang (TW)](https://coupa.ng/crZNo6)
 
 ---
 
@@ -173,7 +173,7 @@ After Z2 / Z3 runs and 200 m track intervals, cushioning on the track is more th
 ## Where to Buy
 
 - **Exact spec I bought:** ASICS Magic Speed 5 **Wide, 27.0 cm** (I normally wear standard-width 27.0 cm in ASICS; this Wide pair fits true to size with slightly more interior room, weighing 195.5 g left and 198.5 g right).
-- **Purchase links:** [Amazon JP](https://link.amazon/B04dInrD2) · [Shopee (TW)](https://s.shopee.tw/2Vty7Fh337)
+- **Purchase links:** [Amazon JP](https://link.amazon/B04dInrD2) · [Shopee (TW)](https://s.shopee.tw/2Vty7Fh337) · [Coupang (TW)](https://coupa.ng/crZNo6)
 
 <small>Updated and prices checked: December 11, 2026. These are affiliate links. Buying through them may earn me a small commission at no extra cost to you.</small>
 

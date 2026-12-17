@@ -19,7 +19,7 @@ description: "The triathlon gear I actually train and race with — swim, bike, 
 | Aero helmet | MET Manta MIPS | [Amazon JP](https://amzn.to/4s4vk15) / [Shopee](https://s.shopee.tw/4AxbLKTsyj) |
 | Road helmet | MET Trenta 3K Carbon MIPS | [Amazon JP](https://amzn.to/3QpY7Ql) / [Shopee](https://s.shopee.tw/5L9Yj0o5Cw) |
 | TT helmet | MET Codatronca | [Shopee](https://s.shopee.tw/3VhuXljmtK) |
-| Race wheels | DT Swiss ARC 1100 62mm | [Amazon JP](https://amzn.to/4xBqV9x) |
+| Race wheels | DT Swiss ARC 1100 62mm | [Amazon JP](https://amzn.to/4xBqV9x) / [Shopee](https://s.shopee.tw/5VXk3RvSrp) |
 | Race wheels | Reserve 52/63 | Zipp ZR1 hub · [Shopee](https://s.shopee.tw/6pyMWIHm4z) |
 | Tires (race) | Vittoria Corsa Pro Speed 29c | [Amazon JP](https://amzn.to/4aEB1wZ) / [Shopee](https://s.shopee.tw/30ldxNCV2P) / [Coupang](https://coupa.ng/cnFwPp) |
 | Tires (training) | Continental GP5000 STR 28mm | [Amazon JP](https://amzn.to/4rySahs) / [Shopee](https://s.shopee.tw/1LdPyLV69p) / [Coupang](https://coupa.ng/cnFwN2) |
@@ -37,7 +37,7 @@ description: "The triathlon gear I actually train and race with — swim, bike, 
 | Race shoes | Adidas Adizero Adios Pro 4 | [Amazon JP](https://amzn.to/4uztDcI) / [Shopee](https://s.shopee.tw/8fQ0i4MlPi) / [Coupang](https://coupa.ng/cnFwz8) |
 | Race shoes | ASICS Metaspeed Edge Tokyo | [Amazon JP](https://amzn.to/4etSJDZ) / [Shopee](https://s.shopee.tw/3g1Kl4SDih) |
 | Training shoes | ASICS Superblast 3 | [Amazon JP](https://amzn.to/4vHmRmi) / [Shopee](https://s.shopee.tw/1qZgZlgvvT) |
-| Speed training shoes | ASICS Magic Speed 5 (Wide) | 27.0 cm, intervals & tempo · [Amazon JP](https://link.amazon/B04dInrD2) / [Shopee](https://s.shopee.tw/2Vty7Fh337) |
+| Speed training shoes | ASICS Magic Speed 5 (Wide) | 27.0 cm, intervals & tempo · [Amazon JP](https://link.amazon/B04dInrD2) / [Shopee](https://s.shopee.tw/2Vty7Fh337) / [Coupang](https://coupa.ng/crZNo6) |
 
 ## ⌚ Tech & Electronics
 

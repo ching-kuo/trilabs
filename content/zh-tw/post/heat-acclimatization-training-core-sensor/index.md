@@ -52,7 +52,7 @@ CORE sensor 買回來已經一段時間了，夏天訓練時會開著監控核�
 
 熱適應訓練的一個核心問題是：你怎麼知道自己「夠熱了」？靠感覺不夠準確。穿著厚厚的訓練衣感覺很熱，不代表核心溫度真的進入適應區間；反過來也成立——有時候核心溫度已經偏高了，主觀感受還沒到達警覺程度。
 
-CORE sensor 穿戴在胸帶上，即時監控核心溫度與 **Heat Strain Index（HSI）**。HSI 是結合核心溫度與皮膚溫度的綜合指標，數值 0–10，量化身體當下的散熱壓力，訊號可以直接傳到 Garmin 或 Wahoo。
+[CORE sensor](https://s.shopee.tw/gSUIV1asv) 穿戴在胸帶上，即時監控核心溫度與 **Heat Strain Index（HSI）**。HSI 是結合核心溫度與皮膚溫度的綜合指標，數值 0–10，量化身體當下的散熱壓力，訊號可以直接傳到 Garmin 或 Wahoo。
 
 ![CORE sensor（上）與 Garmin HRM 心跳帶（下），CORE 夾在胸帶上使用](core_sensor.webp)
 
@@ -78,11 +78,13 @@ CORE 官方建議熱適應訓練的目標落在 **Zone 3 HSI（3–6.9）、持�
 
 [CORE 官方的訓練服](https://corebodytemp.com/products/core-suit)，100% Polypropylene，布重 65 g/m²，專門為熱適應訓練設計，材質密合、保熱效果明確。尺寸我 177cm 穿 M，官方說 M 適合到 180cm，實際穿起來覺得蠻大的，S 可能更合身（S 建議到 172cm，我大概在兩者交界）。
 
-**3M™ 工作防護衣 4510**
+**3M™ 工作防護衣 4510**（[蝦皮](https://s.shopee.tw/7fcEdIPucB) · [Amazon JP](https://link.amazon/B0eO9uyGD)）
 
 這件是意外發現的。最初 CORE suit 的包裹沒收到，臨時去找替代方案買了這件工業用防護衣。後來發現效果很接近——材質同樣是 Polypropylene，布重 47 g/m²，比 CORE suit 的 65 g/m² 輕薄一些，但實際訓練中保熱效果差不多，價格也親民很多，算是 CP 值高的替代選項。
 
 ![左：3M 4510（47 g/m²）右：CORE Heat Training Suit（65 g/m²），材質相同、重量略有差異](suits_comparison.webp)
+
+<small>CORE sensor 與 3M 4510 的連結為聯盟行銷連結，透過連結購買我可能獲得少量回饋，不影響你的購買價格。</small>
 
 拿這件去戶外跑步，路人用很奇怪的眼神看是一定的。某種程度上也是熱適應訓練的一環——習慣不在乎就好。
 

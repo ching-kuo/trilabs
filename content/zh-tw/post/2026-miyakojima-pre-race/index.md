@@ -99,7 +99,9 @@ image: hero_pre_race.webp
 - 碳水目標：**~80g/hr**
 - 咖啡因：200mg（同上）
 
-**電解質**：Precision Fuel & Hydration PH1000 / PH1500 電解質發泡錠（1000 / 1500mg 鈉/L）。去年 sweat test 結果很鹹，鈉流失偏高；今年賽前會重新測一次，再決定電解質的確切補充量。
+**電解質**：Precision Fuel & Hydration PH1000（[蝦皮](https://s.shopee.tw/3LTFTNoGtk) · [Amazon JP](https://link.amazon/B083g444i)）/ PH1500（[蝦皮](https://s.shopee.tw/AUwQ0Xi9aw) · [Amazon JP](https://link.amazon/B0dpWON4Z)）電解質發泡錠（1000 / 1500mg 鈉/L）。去年 sweat test 結果很鹹，鈉流失偏高；今年賽前會重新測一次，再決定電解質的確切補充量。
+
+<small>PH1000 / PH1500 的連結為聯盟行銷連結，透過連結購買我可能獲得少量回饋，不影響你的購買價格。</small>
 
 ![打包好的補給品：能量膠、碳水飲品、電解質](carbs.webp)
 

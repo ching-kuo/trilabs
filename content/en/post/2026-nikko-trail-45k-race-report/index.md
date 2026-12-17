@@ -77,11 +77,13 @@ Inarigawa Aid was still a bit of a walk from the ryokan, so I walked the rest of
 
 ## Gear & Impressions
 
-- **Shoes: Hoka Speedgoat 7**: Solid traction overall. The 5mm lugs worked well in the mud, though I was still cautious on the slick descents because I didn't want to slip.
-- **Apparel & Rain Gear: Arc'teryx Shakedry Jacket, Montbell Storm Cruiser rain pants, 150 merino legging with shorts**: The Shakedry didn't feel stuffy at all and breathed great. It's a shame it's been discontinued for environmental reasons. I carried the rain pants to meet the mandatory gear list, but the rain never got heavy enough to put them on, so I ran the whole way in 150 merino leggings under shorts.
-- **Pack: Salomon ADV Skin 12**: A pretty old version I've had for at least 4-5 years. It easily held 1L of water, mandatory gear, and a pile of solid food, with room to spare.
+- **Shoes: Hoka Speedgoat 7** ([Amazon JP](https://link.amazon/B0c9lRXHq) · [Shopee (TW)](https://s.shopee.tw/AAJZbmWlVg)): Solid traction overall. The 5mm lugs worked well in the mud, though I was still cautious on the slick descents because I didn't want to slip.
+- **Apparel & Rain Gear: Arc'teryx Shakedry Jacket, Montbell Storm Cruiser rain pants ([Amazon JP](https://link.amazon/B0cwtoGrR) · [Shopee (TW)](https://s.shopee.tw/9V3soe6TvV)), 150 merino legging with shorts**: The Shakedry didn't feel stuffy at all and breathed great. It's a shame it's been discontinued for environmental reasons. I carried the rain pants to meet the mandatory gear list, but the rain never got heavy enough to put them on, so I ran the whole way in 150 merino leggings under shorts.
+- **Pack: Salomon ADV Skin 12** ([Amazon JP](https://link.amazon/B05o4YBfz) · [Shopee (TW)](https://s.shopee.tw/115KgtRykh)): A pretty old version I've had for at least 4-5 years. It easily held 1L of water, mandatory gear, and a pile of solid food, with room to spare.
 
 ![Running in the rain wearing the Arc'teryx Shakedry, Salomon ADV Skin 12, and 150 merino leggings](shakedry_rain.webp)
+
+<small>These are affiliate links. Buying through them may earn me a small commission at no extra cost to you.</small>
 
 ## Nutrition
 

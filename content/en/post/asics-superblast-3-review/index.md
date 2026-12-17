@@ -21,7 +21,7 @@ review:
 
 *ASICS Superblast 3 — FF LEAP on top, FF BLAST+ underneath*
 
-I've been running in the Megablast and Superblast 2 for the past several months. The Megablast is fun but too fast-biased for easy days — I kept drifting above Z2 without meaning to. When the Superblast 3 came out with a new foam setup and more stack, I wanted to see if it could handle more of my training volume without that problem.
+I've been running in the Megablast ([Amazon JP](https://link.amazon/B071YZadC) · [Shopee (TW)](https://s.shopee.tw/1qeRgWEGqO)) and Superblast 2 for the past several months. The Megablast is fun but too fast-biased for easy days — I kept drifting above Z2 without meaning to. When the Superblast 3 came out with a new foam setup and more stack, I wanted to see if it could handle more of my training volume without that problem.
 
 After a threshold run and a 2.5-hour progression long run, I think it can. The Superblast 3 is softer, more cushioned, and more versatile than both the Superblast 2 and the Megablast. It's not the most exciting shoe in the ASICS lineup, but it's the most practical one.
 

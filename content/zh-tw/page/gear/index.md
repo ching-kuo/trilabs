@@ -19,7 +19,7 @@ description: "我實際在訓練和比賽中長期使用的鐵人三項裝備清
 | 空氣力學安全帽 | MET Manta MIPS | [Amazon JP](https://amzn.to/4s4vk15) / [蝦皮](https://s.shopee.tw/4AxbLKTsyj) |
 | 訓練用安全帽 | MET Trenta 3K Carbon MIPS | [Amazon JP](https://amzn.to/3QpY7Ql) / [蝦皮](https://s.shopee.tw/5L9Yj0o5Cw) |
 | 計時賽安全帽 | MET Codatronca | [蝦皮](https://s.shopee.tw/3VhuXljmtK) |
-| 比賽輪組 | DT Swiss ARC 1100 62mm | [Amazon JP](https://amzn.to/4xBqV9x) |
+| 比賽輪組 | DT Swiss ARC 1100 62mm | [Amazon JP](https://amzn.to/4xBqV9x) / [蝦皮](https://s.shopee.tw/5VXk3RvSrp) |
 | 比賽輪組 | Reserve 52/63 | Zipp ZR1 花鼓 · [蝦皮](https://s.shopee.tw/6pyMWIHm4z) |
 | 比賽車胎 | Vittoria Corsa Pro Speed 29c | [Amazon JP](https://amzn.to/4aEB1wZ) / [蝦皮](https://s.shopee.tw/30ldxNCV2P) / [酷澎](https://coupa.ng/cnFwPp) |
 | 訓練車胎 | Continental GP5000 STR 28mm | [Amazon JP](https://amzn.to/4rySahs) / [蝦皮](https://s.shopee.tw/1LdPyLV69p) / [酷澎](https://coupa.ng/cnFwN2) |
@@ -37,7 +37,7 @@ description: "我實際在訓練和比賽中長期使用的鐵人三項裝備清
 | 比賽跑鞋 | Adidas Adizero Adios Pro 4 | [Amazon JP](https://amzn.to/4uztDcI) / [蝦皮](https://s.shopee.tw/8fQ0i4MlPi) / [酷澎](https://coupa.ng/cnFwz8) |
 | 比賽跑鞋 | ASICS Metaspeed Edge Tokyo | [Amazon JP](https://amzn.to/4etSJDZ) / [蝦皮](https://s.shopee.tw/3g1Kl4SDih) |
 | 訓練跑鞋 | ASICS Superblast 3 | [Amazon JP](https://amzn.to/4vHmRmi) / [蝦皮](https://s.shopee.tw/1qZgZlgvvT) |
-| 速度訓練跑鞋 | ASICS Magic Speed 5（寬楦） | 27.0 cm，間歇與 tempo 課表 · [Amazon JP](https://link.amazon/B04dInrD2) / [蝦皮](https://s.shopee.tw/2Vty7Fh337) |
+| 速度訓練跑鞋 | ASICS Magic Speed 5（寬楦） | 27.0 cm，間歇與 tempo 課表 · [Amazon JP](https://link.amazon/B04dInrD2) / [蝦皮](https://s.shopee.tw/2Vty7Fh337) / [酷澎](https://coupa.ng/crZNo6) |
 
 ## ⌚ 科技裝置
 

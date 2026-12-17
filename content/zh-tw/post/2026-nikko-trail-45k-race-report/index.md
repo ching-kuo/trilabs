@@ -77,11 +77,13 @@ image: toshogu_autumn.webp
 
 ## 裝備與實際心得
 
-- **鞋：Hoka Speedgoat 7**：抓地力還不錯，5mm 的 lug 在泥地上的效果蠻好的，不過我自己還是怕滑倒，泥濘下坡走得比較小心。
-- **衣著與雨具：Arc'teryx Shakedry Jacket、Montbell Storm Cruiser 雨褲、150 merino legging 配短褲**：Shakedry 跑起來完全不悶，透氣度很好，可惜因為環保原因已經停產了。雨褲是因為強制裝備規定才帶著，當天的雨勢沒大到需要穿，下半身全程就穿 150 merino legging 配短褲跑完。
-- **背包：Salomon ADV Skin 12**：蠻舊款了，應該用了 4、5 年以上。這場裝 1L 水、強制裝備跟一堆固體食物都蠻夠裝的，感覺還可以再多塞一點。
+- **鞋：Hoka Speedgoat 7**（[蝦皮](https://s.shopee.tw/AAJZbmWlVg) · [Amazon JP](https://link.amazon/B0c9lRXHq)）：抓地力還不錯，5mm 的 lug 在泥地上的效果蠻好的，不過我自己還是怕滑倒，泥濘下坡走得比較小心。
+- **衣著與雨具：Arc'teryx Shakedry Jacket、Montbell Storm Cruiser 雨褲（[蝦皮](https://s.shopee.tw/9V3soe6TvV) · [Amazon JP](https://link.amazon/B0cwtoGrR)）、150 merino legging 配短褲**：Shakedry 跑起來完全不悶，透氣度很好，可惜因為環保原因已經停產了。雨褲是因為強制裝備規定才帶著，當天的雨勢沒大到需要穿，下半身全程就穿 150 merino legging 配短褲跑完。
+- **背包：Salomon ADV Skin 12**（[蝦皮](https://s.shopee.tw/115KgtRykh) · [Amazon JP](https://link.amazon/B05o4YBfz)）：蠻舊款了，應該用了 4、5 年以上。這場裝 1L 水、強制裝備跟一堆固體食物都蠻夠裝的，感覺還可以再多塞一點。
 
 ![雨中穿 Arc'teryx Shakedry 配 Salomon ADV Skin 12 與 150 merino legging，淋雨跑山人生好難](shakedry_rain.webp)
+
+<small>以上為聯盟行銷連結，透過連結購買我可能獲得少量回饋，不影響你的購買價格。</small>
 
 ## 補給
 

@@ -99,7 +99,9 @@ Target: **10-12g/kg carbs per day** for two days to top off glycogen stores befo
 - Carb target: **~80g/hr**
 - Caffeine: 200mg (same source)
 
-**Electrolytes**: Precision Fuel & Hydration PH1000 / PH1500 effervescent tablets (1000 / 1500mg sodium/L). Last year's sweat test showed high sodium loss. I'll retest before this race to dial in the exact supplementation.
+**Electrolytes**: Precision Fuel & Hydration PH1000 ([Amazon JP](https://link.amazon/B083g444i) · [Shopee (TW)](https://s.shopee.tw/3LTFTNoGtk)) / PH1500 ([Amazon JP](https://link.amazon/B0dpWON4Z) · [Shopee (TW)](https://s.shopee.tw/AUwQ0Xi9aw)) effervescent tablets (1000 / 1500mg sodium/L). Last year's sweat test showed high sodium loss. I'll retest before this race to dial in the exact supplementation.
+
+<small>The PH1000 / PH1500 links are affiliate links. Buying through them may earn me a small commission at no extra cost to you.</small>
 
 ![Race nutrition packed — gels, carb drink mix, and electrolyte powder](carbs.webp)
 
