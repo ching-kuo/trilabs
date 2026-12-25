@@ -185,3 +185,18 @@ ipw_stat_inband_self:
   other: "30s smoothed in 145–165 W"
 ipw_note:
   other: "Source: Garmin FIT file (11,002 1s records). Plotted at 10s intervals preserving >250 W surges for smooth rendering; summary stats are computed from full 1s data."
+# --- 2026 monthly training volume (volume-2026 shortcode) ---
+vol_title:
+  other: "2026 monthly training volume (km)"
+vol_sub:
+  other: "Apr Miyakojima · Jun broken toe · Aug Lake Toya · Oct 99T · Nov Nikko Trail"
+vol_swim:
+  other: "Swim"
+vol_bike:
+  other: "Bike"
+vol_run:
+  other: "Run"
+vol_total:
+  other: "Year"
+vol_note:
+  other: "Source: Garmin Connect. Includes races and Zwift virtual distance; December runs through 12/24. Monthly figures are rounded, so they may not add up exactly to the yearly total. Each panel has its own vertical scale."

@@ -185,3 +185,18 @@ ipw_stat_inband_self:
   other: "30 秒平滑在 145–165 W 內"
 ipw_note:
   other: "資料來源：Garmin FIT 原始檔（11,002 筆每秒紀錄）。為維持網頁流暢度以每 10 秒取樣繪製，並保留 250 W 以上峰值；統計數字以完整每秒資料計算。"
+# --- 2026 monthly training volume (volume-2026 shortcode) ---
+vol_title:
+  other: "2026 每月訓練量 (km)"
+vol_sub:
+  other: "4 月宮古島 · 6 月腳趾骨折 · 8 月洞爺湖 · 10 月 99T · 11 月日光越野"
+vol_swim:
+  other: "游泳"
+vol_bike:
+  other: "自行車"
+vol_run:
+  other: "跑步"
+vol_total:
+  other: "全年"
+vol_note:
+  other: "資料來源：Garmin Connect，包含比賽，騎車包含 Zwift 虛擬里程，12 月統計至 12/24。各月數字四捨五入，加總與全年略有出入；三張圖的縱軸比例不同。"
