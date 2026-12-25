@@ -28,7 +28,7 @@
           {{- if eq .Language.Lang "zh-tw" -}}繁中
           {{- else if eq .Language.Lang "ja" -}}日本語
           {{- else if eq .Language.Lang "en" -}}EN
-          {{- else -}}{{ .Language.LanguageName }}{{- end -}}
+          {{- else -}}{{ .Language.Label }}{{- end -}}
         </a>
       {{ end }}
     </div>

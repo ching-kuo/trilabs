@@ -1,5 +1,5 @@
 baseURL: "https://trilabs.dev/"
-languageCode: "en"
+locale: "en"
 title: "Tri Labs"
 theme: "insular"
 
@@ -26,8 +26,8 @@ paginate: 9
 languages:
   en:
     contentDir: content/en
-    languageName: "English"
-    languageCode: "en"
+    label: "English"
+    locale: "en"
     weight: 1
     title: "Tri Labs"
     params:
@@ -58,8 +58,8 @@ languages:
 
   zh-tw:
     contentDir: content/zh-tw
-    languageName: "繁體中文"
-    languageCode: "zh-Hant-TW"
+    label: "繁體中文"
+    locale: "zh-Hant-TW"
     weight: 2
     title: "Tri Labs | 數據與耐力"
     params:
@@ -90,8 +90,8 @@ languages:
 
   ja:
     contentDir: content/ja
-    languageName: "日本語"
-    languageCode: "ja"
+    label: "日本語"
+    locale: "ja"
     weight: 3
     title: "Tri Labs | データと耐久力"
     params:
