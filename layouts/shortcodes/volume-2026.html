@@ -28,7 +28,10 @@
     {{- range $s := $sports }}
     {{- $max := math.Max $s.km }}
     <div class="sp"><span>{{ i18n (printf "vol_%s" $s.key) }}</span><span>{{ i18n "vol_total" }} {{ $s.total }} km</span></div>
-    <ol>
+    {{- /* screen readers get one "month: km" summary instead of bare number pairs */ -}}
+    {{- $months := slice }}
+    {{- range $i, $km := $s.km }}{{ $months = $months | append (printf "%d: %d" (add $i 1) $km) }}{{ end }}
+    <ol role="img" aria-label="{{ i18n (printf "vol_%s" $s.key) }} (km): {{ delimit $months ", " }}">
       {{- range $i, $km := $s.km }}
       <li><b>{{ $km }}</b><span class="bar" style="height:{{ math.Round (mul 90 (div (float $km) $max)) }}px;background:var(--c-{{ $s.key }})"></span><span class="mo">{{ add $i 1 }}</span></li>
       {{- end }}

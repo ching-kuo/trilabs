@@ -1,6 +1,6 @@
 ---
 title: "2026 Year in Review: Started High, Ended Low"
-description: "My 2026 triathlon year in review. Miyakojima in April was the best shape I was in all year. After I broke a toe in June, neither Lake Toya nor the 99T got back to that level. A look at the year's race results and monthly training volume to see where the form actually went, plus my goals for the full distance at Challenge Taiwan in 2027."
+description: "My 2026 triathlon year in review. Miyakojima in April was the best shape I was in all year. After I broke a toe in June, I never got back to that level at Lake Toya or the 99T. A look at the year's race results and monthly training volume to see where the form actually went, plus my goals for the full distance at Challenge Taiwan in 2027."
 date: 2026-12-25
 slug: 2026-year-in-review
 draft: true
@@ -30,7 +30,7 @@ Going by placing alone, Lake Toya actually looks the best. But it's a small race
 | Lake Toya | 91.7km, 144.9W (NP 160W) | 23.1km, 5:57/km |
 | 99T | 89.7km, 160W | 20.2km, 5:24/km |
 
-The courses and weather were different at all three, so they can't be compared directly. But the last two were much shorter, so the intensity should have been higher. Instead, my power at the 99T only about matched Miyakojima, and at Lake Toya I was slower on both the bike and the run.
+The courses and weather were different at all three, so they can't be compared directly. But the last two were much shorter, so the intensity should have been higher. Instead, my power at the 99T was only about the same as at Miyakojima, and at Lake Toya I was slower on both the bike and the run.
 
 ## April: Miyakojima
 
@@ -74,15 +74,15 @@ Here's my monthly training volume from Garmin:
 
 Running dropped off in June and July, which is easy to explain. What's left there is from early June and late July. But from August on, my run volume was back to around 100km a month. It was the bike that fell off a cliff after the 99T, with only 200-something km in both October and November. That's less than half of what I rode each month from February to April, and it only started to recover in December.
 
-So the toe only explains the summer. Fall is a different story. After the 99T I was sort of in the off-season, and I was also traveling, so bike volume naturally dropped. I also changed coaches during this time, but there was almost no gap in between, so it had little to do with the lower volume.
+So the toe only explains the summer. In the fall, I really just wasn't training seriously enough. After the 99T I was sort of in the off-season, and I was also traveling, so bike volume naturally dropped. I also changed coaches during this time, but there was almost no gap in between, so it had little to do with the lower volume.
 
-My FTP reflects this too. It was 237W in the summer and I haven't retested since, but going by how riding feels now, I don't think I have that in me anymore. Garmin's automatic estimate for December is 213W. Automatic estimates aren't always accurate, but it points the same way as how I feel. I did need the rest, but it came at a pretty clear cost.
+My FTP reflects this too. It was 237W in the summer and I haven't retested since, but going by how riding feels now, I don't think I have that in me anymore. Garmin's automatic estimate for December is 213W. Automatic estimates aren't always accurate, but the direction matches how I feel. I did need the rest, but it came at a pretty clear cost.
 
 ## This Year I Also Started a Blog
 
 Outside of triathlon, the new thing this year was starting Tri Labs in February. At first I just wanted to keep a record of my training and races. It ended up covering races, gear, cycling routes, and my own [garmin-py](../garmin-py-ai-training-analysis/), and before I knew it I'd written around twenty posts.
 
-The best thing about writing pre-race notes is that there's no getting out of it. The goals and pacing are already written down, so after the race all I can do is check my answers. It's also why this review came together so quickly: I'd written about every race at the time. I recently started an [Instagram (@trilabs.dev)](https://www.instagram.com/trilabs.dev) too, for shorter, more everyday posts. Give it a follow if you're interested.
+The best thing about writing pre-race notes is that there's no getting out of it. The goals and pacing are already written down, so after the race all I can do is grade myself against them. It's also why this review came together so quickly: I'd written about every race at the time. I recently started an [Instagram (@trilabs.dev)](https://www.instagram.com/trilabs.dev) too, for shorter, more everyday posts. Give it a follow if you're interested.
 
 Next up will probably be my thoughts on the Cycliq Fly6 Pro, which I've already tested on outdoor rides. After that, it's Fusion's TEMPO! ONE and TWO trisuits. I'll start with an unboxing and save the long-term review for when I've worn them for a while.
 
@@ -92,7 +92,7 @@ The most important race next year is Challenge Taiwan on April 24, which will be
 
 With that as the baseline, these are the targets I've set for myself:
 
-| Leg | Target | Pace | Reference from this year |
+| Leg | Target | Pace / Speed | Reference from this year |
 |------|------|------|------------|
 | Swim 3.8km | 1:10 | About 1:50/100m | 99T 1:46/100m, Lake Toya 1:59/100m |
 | Bike 180km | 5:20 | About 33.8km/h | Miyakojima 123km, 33.4km/h |
@@ -101,7 +101,7 @@ With that as the baseline, these are the targets I've set for myself:
 
 Allowing 10 to 15 minutes for the two transitions, that comes out to around 10:25-10:30. It's still some way off the 10 hours I originally wrote down, but if I look at sub 11 first, there's about half an hour to spare.
 
-I did hit that swim pace at the 99T, but that was only half the distance, in a brackish river mouth. Flowing Lake (活水湖) is a freshwater lake like Lake Toya, so there's less buoyancy, and I should stay conservative over 3.8km. On the bike, I need to ride slightly faster than at Miyakojima, for another 57km.
+I did hit that swim pace at the 99T, but that was only half the distance, in a brackish river mouth. Flowing Lake (活水湖), the swim venue, is a freshwater lake like Lake Toya, so there's less buoyancy, and I should stay conservative over 3.8km. On the bike, I need to ride slightly faster than at Miyakojima, for another 57km.
 
 The run will probably be the hardest. At Miyakojima I ran 3:56 after riding 123km. Next year I want to run 3:45 after riding 180km, which means going 11 minutes faster on more tired legs. From where I am now, that's a pretty challenging target. If things aren't going well on race day, the run pace will be the first thing I let go of, and I'll focus on getting to the finish safely.
 

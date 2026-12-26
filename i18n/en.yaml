@@ -197,6 +197,6 @@ vol_bike:
 vol_run:
   other: "Run"
 vol_total:
-  other: "Year"
+  other: "Total"
 vol_note:
   other: "Source: Garmin Connect. Includes races and Zwift virtual distance; December runs through 12/24. Monthly figures are rounded, so they may not add up exactly to the yearly total. Each panel has its own vertical scale."
