@@ -3,6 +3,8 @@ title: "Gear"
 description: "The triathlon gear I actually train and race with — swim, bike, run, and tech — with honest notes and no sponsored reviews. Updated whenever my kit changes."
 ---
 
+<small>The Amazon JP, Shopee and Coupang links on this page are affiliate links. Buying through them may earn me a small commission at no extra cost to you.</small>
+
 ## 🏊 Swim
 
 | Item | Brand / Model | Notes |

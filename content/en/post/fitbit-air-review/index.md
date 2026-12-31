@@ -19,6 +19,8 @@ review:
 
 Buy: [Amazon JP](https://amzn.to/4eBLOsv)
 
+<small>This is an affiliate link. Buying through it may earn me a small commission at no extra cost to you.</small>
+
 ---
 
 ## Why I bought it

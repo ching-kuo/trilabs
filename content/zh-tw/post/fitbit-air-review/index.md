@@ -19,6 +19,8 @@ review:
 
 購買連結：[Amazon JP](https://amzn.to/4eBLOsv) · [蝦皮](https://s.shopee.tw/30lmD3dgqk)
 
+<small>本文的 Amazon JP 與蝦皮連結為聯盟行銷連結，透過連結購買我可能獲得少量回饋，不影響你的購買價格。</small>
+
 ---
 
 ## 為什麼買
