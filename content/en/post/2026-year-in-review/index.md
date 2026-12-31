@@ -1,7 +1,7 @@
 ---
 title: "2026 Year in Review: Started High, Ended Low"
 description: "My 2026 triathlon year in review. Miyakojima in April was the best shape I was in all year. After I broke a toe in June, I never got back to that level at Lake Toya or the 99T. A look at the year's race results and monthly training volume to see where the form actually went, plus my goals for the full distance at Challenge Taiwan in 2027."
-date: 2026-12-25
+date: 2026-12-31
 slug: 2026-year-in-review
 categories: ["Training"]
 tags: ["Year in Review", "Triathlon", "Miyakojima", "Challenge Taiwan", "Training"]
