@@ -187,16 +187,14 @@ ipw_note:
   other: "出典：Garmin FIT 元データ（1秒ごと 11,002 件）。表示軽量化のため10秒間隔でプロット（250 W以上のサージは保持）。集計値は全1秒データから算出。"
 # --- 2026 monthly training volume (volume-2026 shortcode) ---
 vol_title:
-  other: "2026年 月間トレーニング量 (km)"
+  other: "月間トレーニング量 2025年・2026年 (km)"
 vol_sub:
-  other: "4月 宮古島 · 6月 足指骨折 · 8月 洞爺湖 · 10月 99T · 11月 日光トレイル"
+  other: "2026年：4月 宮古島 · 6月 足指骨折 · 8月 洞爺湖 · 10月 99T · 11月 日光トレイル"
 vol_swim:
   other: "スイム"
 vol_bike:
   other: "バイク"
 vol_run:
   other: "ラン"
-vol_total:
-  other: "年間"
 vol_note:
-  other: "データ：Garmin Connect。レースと Zwift のバーチャル距離を含み、12月は 12/24 まで。月ごとの数値は四捨五入のため、合計は年間値と一致しない場合があります。縦軸の縮尺は種目ごとに異なります。"
+  other: "データ：Garmin Connect。レースと Zwift のバーチャル距離を含み、2026年12月は 12/30 まで。月ごとの数値は四捨五入のため、合計は年間値と一致しない場合があります。縦軸の縮尺は種目ごとに異なります。"

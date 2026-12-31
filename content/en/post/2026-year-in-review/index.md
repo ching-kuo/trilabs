@@ -3,7 +3,6 @@ title: "2026 Year in Review: Started High, Ended Low"
 description: "My 2026 triathlon year in review. Miyakojima in April was the best shape I was in all year. After I broke a toe in June, I never got back to that level at Lake Toya or the 99T. A look at the year's race results and monthly training volume to see where the form actually went, plus my goals for the full distance at Challenge Taiwan in 2027."
 date: 2026-12-25
 slug: 2026-year-in-review
-draft: true
 categories: ["Training"]
 tags: ["Year in Review", "Triathlon", "Miyakojima", "Challenge Taiwan", "Training"]
 image: hero.webp
@@ -34,7 +33,7 @@ The courses and weather were different at all three, so they can't be compared d
 
 ## April: Miyakojima
 
-January to April was my most complete block of training this year. I ran 174km in January and rode over 660km every month from February to April, including a 180km ride and a 29km run in March. I also did [heat acclimatization training](../heat-acclimatization-training-core-sensor/) before the race, so I'd prepared pretty much everything I needed to.
+January to April was my most complete block of training this year. I ran 174km in January and rode over 660km in both February and March, plus 561km in April including the race. March also had a 180km ride and a 29km run. I also did [heat acclimatization training](../heat-acclimatization-training-core-sensor/) before the race, so I'd prepared pretty much everything I needed to.
 
 On race day my bike target was 162W, and I rode 161.5W. On the run, my quads started to give out after 18-20km and I finished in 3:56. I still had something left aerobically. It was my legs that went first.
 
@@ -77,6 +76,23 @@ Running dropped off in June and July, which is easy to explain. What's left ther
 So the toe only explains the summer. In the fall, I really just wasn't training seriously enough. After the 99T I was sort of in the off-season, and I was also traveling, so bike volume naturally dropped. I also changed coaches during this time, but there was almost no gap in between, so it had little to do with the lower volume.
 
 My FTP reflects this too. It was 237W in the summer and I haven't retested since, but going by how riding feels now, I don't think I have that in me anymore. Garmin's automatic estimate for December is 213W. Automatic estimates aren't always accurate, but the direction matches how I feel. I did need the rest, but it came at a pretty clear cost.
+
+### Compared to Last Year
+
+I also pulled up last year's records to compare:
+
+| | 2025 | 2026 | Change |
+|------|------|------|------|
+| Swim | 130km | 190km | +46% |
+| Bike | 4,286km | 5,716km | +33% |
+| Run | 1,692km | 1,281km | -24% |
+| Total swim/bike/run time | About 364 hours | About 401 hours | +10% |
+
+Over the whole year I actually trained more than last year. Only running went down. Part of that is the toe, but I also ran a marathon in both March and August last year, so my run volume was higher to begin with.
+
+Broken down by period, though, my January to April bike volume was almost the same in both years: 2,407km last year and 2,376km this year. The extra all came from May to September. Last year I barely rode after Miyakojima, with only 566km over those five months, compared to 2,506km this year.
+
+From October to December it's the other way around: 1,313km last year and only 834km this year, down 36%. Last year's volume in those months carried straight through to Miyakojima. This year I'm starting my Challenge Taiwan build from a lower point, so I have more to make up over the next four months than I did last year.
 
 ## This Year I Also Started a Blog
 
