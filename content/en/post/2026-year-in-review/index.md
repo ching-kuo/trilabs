@@ -83,12 +83,12 @@ I also pulled up last year's records to compare:
 
 | | 2025 | 2026 | Change |
 |------|------|------|------|
-| Swim | 130km | 190km | +46% |
+| Swim | 128km | 190km | +48% |
 | Bike | 4,286km | 5,716km | +33% |
 | Run | 1,692km | 1,281km | -24% |
-| Total swim/bike/run time | About 364 hours | About 401 hours | +10% |
+| Total swim/bike/run time | 355 hours | 388 hours | +9% |
 
-Over the whole year I actually trained more than last year. Only running went down. Part of that is the toe, but I also ran a marathon in both March and August last year, so my run volume was higher to begin with.
+The hours are Strava moving time, which averages out to about 7.5 hours a week this year and 6.8 last year. Over the whole year I actually trained more than last year. Only running went down. Part of that is the toe, but I also ran a marathon in both March and August last year, so my run volume was higher to begin with.
 
 Broken down by period, though, my January to April bike volume was almost the same in both years: 2,407km last year and 2,376km this year. The extra all came from May to September. Last year I barely rode after Miyakojima, with only 566km over those five months, compared to 2,506km this year.
 

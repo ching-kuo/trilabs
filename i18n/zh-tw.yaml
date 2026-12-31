@@ -197,4 +197,4 @@ vol_bike:
 vol_run:
   other: "跑步"
 vol_note:
-  other: "資料來源：Garmin Connect，包含比賽，騎車包含 Zwift 虛擬里程，2026 年 12 月統計至 12/30。各月數字四捨五入，加總與全年略有出入；三張圖的縱軸比例不同。"
+  other: "資料來源：每月為 Garmin Connect，全年合計為 Strava，包含比賽，騎車包含 Zwift 虛擬里程，2026 年 12 月統計至 12/30。各月加總與全年略有出入；三張圖的縱軸比例不同。"
